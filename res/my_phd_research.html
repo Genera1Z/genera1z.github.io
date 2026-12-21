@@ -1,0 +1,1400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rongzhen Zhao research dossier</title>
+<meta name="description" content="Auditable open-science and community-adoption dossier accompanying Rongzhen Zhao's postdoctoral and fellowship applications (compiled 20 Dec 2026).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #0D2238;
+  --navy-2: #173452;
+  --bg: #F6F6F2;
+  --surface: #FFFFFF;
+  --ink: #161C24;
+  --muted: #52606D;
+  --line: #DFE4E8;
+  --line-strong: #C5CDD5;
+  --em: #0F7A61;
+  --em-dark: #0A5B48;
+  --em-light: #5FE0B8;
+  --em-soft: #EBF6F2;
+  --mint: #A2DAC9;
+  --grey-bar: #9AA5B1;
+  --grey-cell: #E4E8EC;
+  --amb-bg: #FDF4E3;
+  --amb-ink: #804E00;
+  --amb-line: #EBCFA0;
+  --slate-bg: #EEF2F6;
+  --slate-ink: #3E4C59;
+  --serif: "Newsreader", Georgia, "Charter", "Times New Roman", serif;
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --maxw: 1180px;
+}
+
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 15.5px/1.62 var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--em-dark); text-underline-offset: 2px; }
+a:hover { color: var(--navy); }
+a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible {
+  outline: 2.5px solid var(--em);
+  outline-offset: 2px;
+}
+
+.wrap {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding-inline: clamp(18px, 4vw, 40px);
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(155deg, var(--navy) 0%, #112C47 100%);
+  color: #F4F7FA;
+  padding-block: clamp(28px, 4.2vw, 52px);
+}
+.hero a { color: var(--em-light); }
+.hero-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px 20px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(255,255,255,.14);
+}
+.idline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 14px;
+  font-size: 14px;
+  color: #CBD6E2;
+}
+.idline strong {
+  font-family: var(--serif);
+  font-size: 20px;
+  font-weight: 600;
+  color: #FFFFFF;
+  letter-spacing: -0.01em;
+}
+.eyebrow {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--em-light);
+  margin-top: 22px;
+}
+.hero h1 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(29px, 3.8vw, 44px);
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  margin: 10px 0 0;
+  max-width: 28ch;
+  color: #FFFFFF;
+}
+.hero-sub {
+  margin: 14px 0 0;
+  max-width: 72ch;
+  font-size: 16px;
+  line-height: 1.55;
+  color: #D2DCE6;
+}
+.hero-sub strong { color: #FFFFFF; font-weight: 600; }
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.48fr) minmax(0, 1fr);
+  gap: 20px 28px;
+  margin-top: 28px;
+  align-items: stretch;
+}
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.kpi {
+  background: #FFFFFF;
+  color: var(--ink);
+  border-radius: 10px;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-top: 3px solid var(--em);
+}
+.kpi-lbl {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--em-dark);
+}
+.kpi-val {
+  font-family: var(--serif);
+  font-size: clamp(27px, 2.9vw, 35px);
+  font-weight: 600;
+  line-height: 1.08;
+  margin-top: 8px;
+  color: var(--navy);
+  font-variant-numeric: tabular-nums;
+}
+.kpi-val small {
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--muted);
+  margin-left: 4px;
+}
+.kpi-desc {
+  margin: 8px 0 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #414E5C;
+}
+
+.verdict-card {
+  background: rgba(255,255,255,.07);
+  border: 1px solid rgba(255,255,255,.18);
+  border-radius: 12px;
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.v-eyebrow {
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--em-light);
+}
+.verdict-card blockquote {
+  margin: 10px 0 14px;
+  font-family: var(--serif);
+  font-size: clamp(20px, 2.1vw, 24px);
+  line-height: 1.28;
+  color: #FFFFFF;
+  font-weight: 500;
+}
+.v-badges {
+  display: grid;
+  gap: 8px;
+  padding-block: 12px;
+  border-top: 1px solid rgba(255,255,255,.14);
+  border-bottom: 1px solid rgba(255,255,255,.14);
+}
+.v-badges div {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  font-size: 13.5px;
+  color: #DCE5EE;
+}
+.v-badges b {
+  font-family: var(--sans);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--em-light);
+  min-width: 68px;
+  font-variant-numeric: tabular-nums;
+}
+.v-cite {
+  margin-top: 12px;
+  font-size: 12.8px;
+  line-height: 1.45;
+  color: #C7D3DF;
+}
+.v-cite strong { color: #FFFFFF; }
+
+/* STICKY NAV */
+.subnav-wrap {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(255,255,255,.94);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+.subnav {
+  display: flex;
+  gap: 4px 20px;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding-block: 11px;
+  font-size: 13.5px;
+}
+.subnav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 3px 0;
+  border-bottom: 2px solid transparent;
+}
+.subnav a:hover, .subnav a.active {
+  color: var(--navy);
+  border-bottom-color: var(--em);
+}
+.subnav .sn {
+  font-size: 11.5px;
+  color: var(--em-dark);
+  font-weight: 700;
+  margin-right: 4px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* BRIEF GUIDE STRIP */
+.guide-strip {
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+  padding-block: 20px;
+}
+.guide-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px 28px;
+}
+.guide-grid h3 {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: var(--navy);
+  margin: 0 0 5px;
+}
+.guide-grid p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+/* SECTIONS */
+section.sec {
+  padding-block: clamp(32px, 4.4vw, 52px);
+  border-bottom: 1px solid var(--line);
+}
+section.sec.alt { background: var(--surface); }
+.sec-head {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 24px;
+  max-width: 78ch;
+}
+.sec-num {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--em-dark);
+}
+.sec-head h2 {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: clamp(24px, 2.8vw, 32px);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  margin: 0;
+  color: var(--navy);
+}
+.lede {
+  margin: 6px 0 0;
+  font-size: 15.5px;
+  line-height: 1.58;
+  color: var(--muted);
+  max-width: 74ch;
+}
+.callout {
+  background: var(--em-soft);
+  border-left: 3.5px solid var(--em);
+  padding: 13px 16px;
+  border-radius: 0 8px 8px 0;
+  font-size: 14.2px;
+  line-height: 1.52;
+  color: var(--ink);
+  margin: 18px 0;
+  max-width: 82ch;
+}
+.callout.neutral {
+  background: var(--slate-bg);
+  border-left-color: var(--navy-2);
+}
+.note {
+  font-size: 13px;
+  line-height: 1.52;
+  color: var(--muted);
+  margin: 12px 0 0;
+  max-width: 86ch;
+}
+
+/* SECTION 01: EXPERT */
+.outcome-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 22px;
+}
+.outcome-box {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px 16px;
+}
+.outcome-box b {
+  display: block;
+  font-family: var(--serif);
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--navy);
+  line-height: 1.1;
+}
+.outcome-box span {
+  display: block;
+  margin-top: 5px;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.4;
+}
+.ev-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+.ev-card {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 16px 18px;
+}
+.ev-card h4 {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  color: var(--em-dark);
+}
+.ev-card p {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 16.5px;
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+/* STAT STRIP */
+.stat-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  overflow: hidden;
+  margin-bottom: 22px;
+}
+.stat-cell {
+  padding: 16px 18px;
+  border-right: 1px solid var(--line);
+}
+.stat-cell:last-child { border-right: 0; }
+.stat-cell b {
+  display: block;
+  font-family: var(--serif);
+  font-size: clamp(26px, 2.7vw, 33px);
+  font-weight: 600;
+  color: var(--navy);
+  line-height: 1.05;
+  font-variant-numeric: tabular-nums;
+}
+.stat-cell span {
+  display: block;
+  margin-top: 6px;
+  font-size: 13px;
+  line-height: 1.42;
+  color: var(--muted);
+}
+
+/* WAFFLE PANEL */
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 20px 22px;
+  margin-bottom: 22px;
+}
+.panel h3 {
+  margin: 0;
+  font-size: 16.5px;
+  font-weight: 600;
+  color: var(--navy);
+}
+.panel-sub {
+  margin: 5px 0 0;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+.sbar {
+  display: flex;
+  height: 30px;
+  border-radius: 6px;
+  overflow: hidden;
+  margin: 16px 0 10px;
+  font-size: 13px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.sbar span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.sb-built { background: var(--navy); color: #FFFFFF; }
+.sb-bench { background: var(--em); color: #FFFFFF; }
+.sb-cite { background: var(--mint); color: var(--navy); }
+.sb-none { background: var(--grey-cell); color: #4B5563; }
+
+.wf-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(30px, 1fr));
+  gap: 5px;
+  margin: 14px 0 12px;
+}
+.wf-grid i {
+  aspect-ratio: 1;
+  border-radius: 5px;
+  display: grid;
+  place-items: center;
+  font: 700 12.5px var(--sans);
+  font-style: normal;
+  cursor: help;
+}
+.w-built { background: var(--navy); color: #FFFFFF; }
+.w-bench { background: var(--em); color: #FFFFFF; }
+.w-cite { background: var(--mint); color: var(--navy); }
+.w-none { background: var(--grey-cell); color: transparent; }
+
+.wf-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  font-size: 13px;
+  color: #364152;
+}
+.wf-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.wf-legend i {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+}
+.wf-math {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--line-strong);
+  font-size: 13.5px;
+  color: var(--ink);
+}
+
+/* TABLES */
+.tscroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.8px;
+  line-height: 1.45;
+}
+thead th {
+  text-align: left;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: var(--muted);
+  padding: 9px 12px 9px 0;
+  border-bottom: 1.5px solid var(--navy);
+  vertical-align: bottom;
+}
+tbody td {
+  padding: 10px 12px 10px 0;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+tbody tr.row-me td { background: var(--em-soft); }
+tbody tr.row-me td:first-child { border-left: 3px solid var(--em); padding-left: 8px; }
+tbody tr.row-rest td { background: #FAFBFB; color: #364152; }
+tbody tr.built-row td:first-child { border-left: 3px solid var(--em); padding-left: 8px; }
+td.num, th.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  padding-right: 14px;
+}
+td.strong { font-weight: 700; color: var(--navy); }
+td.muted, .muted { color: var(--muted); }
+td.zero { color: #9AA5B1; }
+td.seed3 { color: var(--em-dark); font-weight: 600; }
+td.rank { font-weight: 700; color: var(--navy); white-space: nowrap; }
+.tie {
+  display: inline-block;
+  margin-left: 5px;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: var(--slate-bg);
+  color: var(--slate-ink);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  vertical-align: 1px;
+}
+.ptitle { font-weight: 600; color: var(--ink); }
+.pauth { font-size: 12.3px; color: var(--muted); margin-top: 2px; }
+.sub-role { font-size: 12.2px; color: var(--em-dark); font-weight: 500; margin-top: 2px; }
+.tiny-note { font-size: 12px; font-weight: 400; color: var(--muted); }
+
+/* TWO COL */
+.two-col {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 20px;
+}
+.two-col .panel { margin-bottom: 0; }
+
+/* BARS */
+.cmp-grid {
+  display: grid;
+  gap: 16px;
+  margin-top: 14px;
+}
+.met {
+  display: grid;
+  grid-template-columns: 165px minmax(0, 1fr);
+  gap: 8px 18px;
+  align-items: center;
+}
+.met h4 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--navy);
+}
+.bars { display: grid; gap: 5px; }
+.brow {
+  display: grid;
+  grid-template-columns: 185px minmax(0, 1fr) 92px;
+  gap: 10px;
+  align-items: center;
+  font-size: 13px;
+}
+.brow em { font-style: normal; color: var(--muted); }
+.trk {
+  height: 15px;
+  background: #ECEFF2;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.fill { height: 100%; border-radius: 4px; min-width: 2px; }
+.f2 { background: var(--em); }
+.f1 { background: var(--navy-2); }
+.f0 { background: var(--grey-bar); }
+.bval { font-variant-numeric: tabular-nums; font-weight: 600; color: var(--ink); white-space: nowrap; }
+.bval small { font-weight: 400; color: var(--muted); }
+
+/* TAGS & TIER PILLS */
+.tier-pill, .tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 99px;
+  white-space: nowrap;
+  line-height: 1.35;
+}
+.tp-code { background: var(--navy); color: #FFFFFF; }
+.tp-module { background: var(--em); color: #FFFFFF; }
+.tp-proto { background: #2D7D9A; color: #FFFFFF; }
+.tp-base { background: #DCEEE8; color: #0B5342; }
+.tp-cite { background: #ECEFF2; color: #4A5562; }
+.tag-amb { background: var(--amb-bg); color: var(--amb-ink); border: 1px solid var(--amb-line); }
+.tag-slate { background: var(--slate-bg); color: var(--slate-ink); }
+.tag-scope { background: #F0F4F8; color: #334E68; border: 1px solid #D9E2EC; margin-top: 3px; }
+.tag-em { background: var(--em-soft); color: var(--em-dark); margin-left: 4px; }
+.use-desc { font-size: 12.8px; color: #3E4C59; margin-top: 4px; }
+
+/* APPENDIX CONTROLS */
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.flt { display: flex; flex-wrap: wrap; gap: 6px; }
+.flt button {
+  appearance: none;
+  font: 500 12.8px var(--sans);
+  padding: 6px 11px;
+  border-radius: 99px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+}
+.flt button:hover { border-color: var(--navy); }
+.flt button[aria-pressed="true"] {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: #FFFFFF;
+}
+.flt .fc { opacity: .72; font-variant-numeric: tabular-nums; margin-left: 2px; }
+.tools-right {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.search-in {
+  font: 400 13.2px var(--sans);
+  padding: 6px 11px;
+  border: 1px solid var(--line-strong);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--ink);
+  min-width: 220px;
+}
+.ghost-btn {
+  appearance: none;
+  font: 500 12.6px var(--sans);
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--navy);
+  cursor: pointer;
+}
+.ghost-btn:hover { background: var(--slate-bg); }
+.count-line { font-size: 12.8px; color: var(--muted); margin: 0 0 10px; }
+
+/* EVIDENCE QUOTE */
+details.qbox { margin-top: 6px; }
+details.qbox summary {
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--em-dark);
+  list-style: none;
+  display: inline-block;
+}
+details.qbox summary::-webkit-details-marker { display: none; }
+details.qbox summary::before { content: "▸ "; font-size: 11px; }
+details.qbox[open] summary::before { content: "▾ "; }
+.qbody {
+  margin-top: 5px;
+  padding: 8px 10px;
+  background: #F4F7F9;
+  border-left: 2.5px solid var(--em);
+  border-radius: 0 5px 5px 0;
+  font-size: 12.3px;
+  line-height: 1.48;
+  color: #334155;
+}
+
+/* ARCHIVE DETAILS */
+details.archive {
+  margin-top: 20px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  padding: 4px 16px 10px;
+}
+details.archive > summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--navy);
+  padding: 12px 0;
+}
+
+/* FOOTER */
+footer {
+  background: var(--navy);
+  color: #CBD6E2;
+  padding-block: 26px;
+  font-size: 13px;
+  line-height: 1.55;
+}
+footer a { color: var(--em-light); }
+footer p { margin: 4px 0; max-width: 90ch; }
+
+/* RESPONSIVE */
+@media (max-width: 960px) {
+  .hero-grid, .two-col { grid-template-columns: 1fr; }
+  .outcome-row, .stat-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stat-cell:nth-child(2) { border-right: 0; }
+  .stat-cell:nth-child(1), .stat-cell:nth-child(2) { border-bottom: 1px solid var(--line); }
+  .ev-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .guide-grid { grid-template-columns: 1fr; gap: 12px; }
+}
+@media (max-width: 640px) {
+  .kpi-grid, .outcome-row, .stat-strip, .ev-grid { grid-template-columns: 1fr; }
+  .stat-cell { border-right: 0; border-bottom: 1px solid var(--line); }
+  .stat-cell:last-child { border-bottom: 0; }
+  .met { grid-template-columns: 1fr; }
+  .brow { grid-template-columns: 130px minmax(0, 1fr) 76px; font-size: 12.2px; }
+  .search-in { width: 100%; }
+}
+
+.snap-pill {
+  font-size: 12px;
+  font-weight: 500;
+  color: #CBD6E2;
+  border: 1px solid rgba(255,255,255,.18);
+  background: rgba(255,255,255,.06);
+  padding: 5px 11px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.bridge-strip {
+  background: var(--em-soft);
+  border: 1px solid #C2E2D6;
+  border-left: 4px solid var(--em);
+  border-radius: 8px;
+  padding: 13px 17px;
+  margin-bottom: 18px;
+  font-size: 13.8px;
+  line-height: 1.55;
+  color: var(--ink);
+}
+.bridge-strip strong.bhead {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--em-dark);
+  margin-bottom: 5px;
+}
+.bridge-strip ul {
+  margin: 0;
+  padding-left: 18px;
+}
+.bridge-strip li + li { margin-top: 3px; }
+.tp-rt{background:#fff7e0;color:#6b4e00;border:1px solid #e6cf8a;margin-left:6px}
+</style>
+</head>
+<body>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-top">
+      <div class="idline">
+        <strong>Rongzhen Zhao</strong>
+        <span>Computer Vision &amp; Object-Centric Learning · Aalto University</span>
+        <a href="https://github.com/Genera1Z" target="_blank" rel="noopener">github.com/Genera1Z</a>
+      </div>
+      <span class="snap-pill">Snapshot · 20 Dec 2026</span>
+    </div>
+
+    <span class="eyebrow">Supplementary Research Record · Compiled 20 Dec 2026</span>
+    <h1>Independent endorsement, reproducible infrastructure, and community adoption in object-centric vision</h1>
+    <p class="hero-sub">
+      <strong>Plain-English context:</strong> My doctoral work develops <em>object-centric visual learning</em> — teaching AI systems to break scenes and videos into distinct, trackable objects without manual labels, a building block for robotics, physical world models, and efficient vision-language systems. This page documents verifiable evidence of research quality, openness, and reuse by independent groups.
+    </p>
+
+    <div class="hero-grid">
+      <div class="kpi-grid">
+        <div class="kpi">
+          <div class="kpi-lbl">Community reuse · all fields</div>
+          <div class="kpi-val">14 <small>built on my work · 17 compare against it</small></div>
+          <p class="kpi-desc">Across 46 external citing papers (self-citations excluded): 14 run my code/checkpoints or reuse my recipe/protocol (13 excl. collaborator<sup>*</sup>); 17 compare against my methods in result tables.</p>
+        </div>
+        <div class="kpi">
+          <div class="kpi-lbl">Open-science standard · 2025–26</div>
+          <div class="kpi-val">6 / 6 <small>vs 0 / 22 independent</small></div>
+          <p class="kpi-desc">Every first-author paper I have published since 2025 releases code, checkpoints, training logs and artifacts for 3 seeds. No independent paper in the 37-paper core scope releases logs or 3-seed checkpoints.</p>
+        </div>
+        <div class="kpi">
+          <div class="kpi-lbl">Citation impact · 2025–26 scope</div>
+          <div class="kpi-val">2 of top 3 <small>self-cites removed</small></div>
+          <p class="kpi-desc">Among 37 method papers: <strong>#1 MetaSlot</strong> (13 external cites) and <strong>#2 (tie) DIAS</strong> (11 external cites). First-author output: 6 papers vs 2 for the next researcher (7 led incl. MetaSlot).</p>
+        </div>
+        <div class="kpi">
+          <div class="kpi-lbl">Auditable artifacts · since 2025</div>
+          <div class="kpi-val">328 <small>ckpts · 305 logs</small></div>
+          <p class="kpi-desc">Includes 7 competing baselines re-trained under one fair recipe (115 checkpoints) and 8 ready-to-use datasets (about 1,100 downloads, counting the most-downloaded file of each dataset release).</p>
+        </div>
+      </div>
+
+      <aside class="verdict-card" aria-label="Independent pre-examination summary">
+        <div>
+          <span class="v-eyebrow">Independent PhD Pre-Examination · Nov 2026</span>
+          <blockquote>“I think this is an unusually high level of transparency.”</blockquote>
+          <div class="v-badges">
+            <div><b>5 / 5</b><span>Thesis grade — <em>Excellent</em></span></div>
+            <div><b>Top 10%</b><span>Recommended for Aalto’s doctoral thesis award</span></div>
+            <div><b>A</b><span>Publish as is, no revisions required</span></div>
+          </div>
+        </div>
+        <div class="v-cite">
+          <strong>Francesco Locatello</strong> — who introduced Slot Attention (NeurIPS 2020); Assistant Professor, ISTA; ERC Starting Grant 2026. Pre-examiner, Aalto University (27 Nov 2026). <a href="#expert">Read criterion-by-criterion excerpts →</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</header>
+
+<div class="guide-strip">
+  <div class="wrap guide-grid">
+    <div>
+      <h3>1 · Why read this page?</h3>
+      <p>For reviewers outside computer vision, subfield venue names and raw citation counts can be hard to calibrate. This dossier translates impact into universal signals: <strong>expert endorsement, independent replication, and real reuse</strong>.</p>
+    </div>
+    <div>
+      <h3>2 · Fixed core scope (and sensitivity checks)</h3>
+      <p>Comparisons focus on the <strong>37 slot-attention object-centric method papers</strong> first made public in 2025–2026 (my first object-centric paper: Oct 2024). <a href="#scopes">Section 05</a> widens the scope up to all 253 papers since 2020.</p>
+    </div>
+    <div>
+      <h3>3 · Verification &amp; honest disclosures</h3>
+      <p>My own papers are excluded from every count; the citation ranking also drops any citing paper that shares an author with the cited one (OpenAlex, 20 Dec 2026). <sup>*</sup>One application/analysis citation (<em>HHS</em>, CVPR 2026 Workshop, outside the 37-paper core scope) is co-authored by a collaborator (labelled <em>Collaborator</em> in Section 06). Excluding it yields 13/45 external papers built on my work and 16/27 slot-attention OCL citing papers; all 37-paper core-scope counts are unaffected.</p>
+    </div>
+  </div>
+</div>
+
+<div class="subnav-wrap">
+  <div class="wrap">
+    <nav class="subnav" aria-label="Dossier sections">
+      <a href="#top">Overview</a>
+      <a href="#expert"><span class="sn">01</span>Expert review</a>
+      <a href="#impact"><span class="sn">02</span>Adoption &amp; citations</a>
+      <a href="#open"><span class="sn">03</span>Open science</a>
+      <a href="#peers"><span class="sn">04</span>Peer comparison</a>
+      <a href="#scopes"><span class="sn">05</span>Scope checks</a>
+      <a href="#audit"><span class="sn">06</span>Paper-by-paper audit</a>
+    </nav>
+  </div>
+</div>
+
+<main>
+  <!-- SECTION 01: EXPERT ASSESSMENT -->
+  <section class="sec alt" id="expert">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">Section 01 · Independent Peer Judgment</span>
+        <h2>Pre-examination assessment by the researcher who introduced Slot Attention</h2>
+        <p class="lede">Excerpts from Francesco Locatello’s formal pre-examination report on the doctoral thesis <em>“Advancing slot attention for object-centric visual representation and understanding”</em> (Aalto University, 27 Nov 2026), grouped by criteria commonly scored by fellowship and postdoctoral panels.</p>
+      </div>
+      <div class="outcome-row">
+        <div class="outcome-box"><b>5 / 5</b><span>Overall grade (<em>Excellent</em>)</span></div>
+        <div class="outcome-box"><b>Yes (~10%)</b><span>Recommended for Aalto doctoral thesis award</span></div>
+        <div class="outcome-box"><b>A</b><span>Permission to publish as is; no revisions</span></div>
+        <div class="outcome-box"><b>5 of 5</b><span>Quality criteria passed: novelty, presentation, contribution, methods, ethics</span></div>
+      </div>
+      <div class="ev-grid">
+        <article class="ev-card"><h4>Originality &amp; significance</h4><p>“The results are original and are significant in the subfield of study.” The thesis is “a distinct contribution to knowledge.”</p></article>
+<article class="ev-card"><h4>Novelty of the agenda</h4><p>Of the four problems tackled, temporal coherence in video and compatibility with vision-language models are “in my opinion the most novel investigations in the thesis.”</p></article>
+<article class="ev-card"><h4>Quality of ideas</h4><p>“The pre-heating idea that predicts sample-specific initialization is elegant.” Object-centric token pruning is “a very nice idea.”</p></article>
+<article class="ev-card"><h4>Rigour &amp; open science</h4><p>“Accessible source code, model checkpoints, and training logs for all tested random seeds with reproduced baselines.” “The evaluation is well organized and convincing.”</p></article>
+<article class="ev-card"><h4>Communication</h4><p>“Scientifically correct and clearly explained with perfect english,” with “clear and explicative illustrations.”</p></article>
+<article class="ev-card"><h4>Research vision</h4><p>“I find the 4D and interactive learning particularly interesting,” especially “the connection to world modeling.”</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 02: ADOPTION & CITATIONS -->
+  <section class="sec" id="impact">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">Section 02 · External Use &amp; Citation Impact</span>
+        <h2>Other groups cite the work — and use it as their starting point or baseline</h2>
+        <p class="lede">Most of my object-centric papers appeared in 2025–2026 (the first in October 2024), so lifetime citation counts are still modest: Google Scholar counts 85 citations to them, my own papers included, and 46 papers by other groups cite them — substantial traction inside a compact subfield (37 slot-attention method papers in 2025–2026; 253 total listed since 2020). A stronger indicator of utility is <strong>how external teams engage with the work</strong>: running released code, adapting modules, or benchmarking against it.</p>
+      </div>
+
+      <div class="bridge-strip">
+        <strong class="bhead">Cross-field &amp; downstream reach beyond slot-attention benchmarks</strong>
+        <ul>
+          <li><strong>VLM token pruning, editing &amp; embodied inference:</strong> <em>OC-VTP</em> (CVPR 2026 Findings) is run, adapted, or benchmarked in <em>Measured Once</em> (arXiv Dec 2026), <em>SCOPE</em> (arXiv Dec 2026), <em>DiffPrune</em> (arXiv Aug 2026), and <em>Less Vision Is All You Need</em> (UNIMORE thesis), and cited by <em>MedPruneVLM</em> (ACCV 2026), <em>BoxAware</em> (3D MLLMs), and <em>FedVLA</em> (IEEE INFOCOM 2027).</li>
+          <li><strong>World models, streaming video &amp; spatial AI:</strong> <em>MaskWM</em> (arXiv Dec 2026) follows the <em>DIAS</em> protocol for object-centric world modeling; <em>InfoGeo</em> (ICML 2026) adopts the <em>DIAS</em> slot-attention design for UAV geo-localization; <em>SlotMemory</em> (arXiv May 2026) and <em>HCLSM</em> (arXiv Mar 2026) cite this line for streaming long-video generation and causal latent state machines.</li>
+        </ul>
+      </div>
+
+      <div class="stat-strip">
+        <div class="stat-cell"><b>14</b><span>External papers directly built on my code, checkpoints, recipe, modules, or protocol (13 excl. collaborator<sup>*</sup>)</span></div>
+        <div class="stat-cell"><b>17</b><span>External papers comparing against my methods in their result tables (bar to beat)</span></div>
+        <div class="stat-cell"><b>14 <small style="font-size:16px;font-weight:500;color:#52606D">(8 ≥3)</small></b><span>External papers citing 2+ of my papers (and 8 citing 3+): following a research line, not one result</span></div>
+        <div class="stat-cell"><b>17 of 28</b><span>Slot-attention OCL citing papers that build on or test against my work (16 of 27 excl. collaborator<sup>*</sup>)</span></div>
+      </div>
+
+      <div class="panel">
+        <h3>How the 29 external method papers (2025–2026) treat my work — mutually exclusive breakdown</h3>
+        <p class="panel-sub">Each square represents <strong>1 of the 29</strong> method papers in the fixed 37-paper scope written by other groups. Numbers inside squares indicate how many of my papers that paper cites. Hover over any square for the paper title.</p>
+        <div class="sbar" role="img" aria-label="29 external method papers: 7 built on my work, 5 benchmark only, 4 cite only, 13 do not cite"><span class="sb-built" style="width:24.14%" title="Built on my work: 7">7</span><span class="sb-bench" style="width:17.24%" title="Benchmark only: 5">5</span><span class="sb-cite" style="width:13.79%" title="Cite only: 4">4</span><span class="sb-none" style="width:44.83%" title="Do not cite: 13">13</span></div>
+        <div class="wf-grid" role="img" aria-label="29 squares representing external 2025-2026 method papers">
+          <i class="w-built" title="iSEE: Object Permanence Through Self-Supervision — Directly built on my work (also benchmark against it) (cites 3 of my papers)">3</i>
+<i class="w-built" title="Selective Synergistic Learning for Video Object-Centric Learning — Directly built on my work (also benchmark against it) (cites 3 of my papers)">3</i>
+<i class="w-built" title="QASA: Quality-Guided K-Adaptive Slot Attention for Unsupervised Object-Centric Learning — Directly built on my work (also benchmark against it) (cites 3 of my papers)">3</i>
+<i class="w-built" title="SSR: Similarity-Shift Refinement for Training-Free Object-Centric Masks — Directly built on my work (also benchmark against it) (cites 3 of my papers)">3</i>
+<i class="w-built" title="TSA: Temporal Slot Activation for Persistent Object-Centric Video Representation — Directly built on my work (also benchmark against it) (cites 3 of my papers)">3</i>
+<i class="w-built" title="Dual-State Slot Attention: Decoupling Appearance and Identity for Video Object-Centric Learning — Directly built on my work (also benchmark against it) (cites 3 of my papers)">3</i>
+<i class="w-built" title="Semantic Slots for Video Object-Centric Learning — Directly built on my work (also benchmark against it) (cites 1 of my papers)">1</i>
+<i class="w-bench" title="When Slots Compete: Slot Merging in Object-Centric Learning — Benchmark against my methods only (cites 4 of my papers)">4</i>
+<i class="w-bench" title="Steering Training Trajectories in Diffusion Representation Learning — Benchmark against my methods only (cites 1 of my papers)">1</i>
+<i class="w-bench" title="DynaProto: Dynamic Prototypical Contrast for Temporally Consistent Object-Centric Learning — Benchmark against my methods only (cites 1 of my papers)">1</i>
+<i class="w-bench" title="Unsupervised Structural Scene Decomposition via Foreground-Aware Slot Attention with Pseudo-Mask Guidance — Benchmark against my methods only (cites 1 of my papers)">1</i>
+<i class="w-bench" title="SlotMatch: Distilling Object-Centric Representations for Unsupervised Video Segmentation — Benchmark against my methods only (cites 1 of my papers)">1</i>
+<i class="w-cite" title="CoSlot: Clip-Level Joint Slot Binding for Video Object-Centric Learning — Cite my work only (cites 4 of my papers)">4</i>
+<i class="w-cite" title="From Vicious to Virtuous Cycles: Synergistic Representation Learning for Unsupervised Video Object-Centric Learning — Cite my work only (cites 2 of my papers)">2</i>
+<i class="w-cite" title="LinSlot: Exploiting Linear Representation hypothesis for unsupervised attribute discovery from slot based object representation — Cite my work only (cites 1 of my papers)">1</i>
+<i class="w-cite" title="Reconstruction-Guided Slot Curriculum: Addressing Object Over-Fragmentation in Video Object-Centric Learning — Cite my work only (cites 1 of my papers)">1</i>
+<i class="w-none" title="GeoCo-SAVi: Geometry-Consistent Slot Attention for Explicitly Editable Object Representations — Do not cite my work"></i>
+<i class="w-none" title="ContextFusion and Bootstrap: An Effective Approach to Improve Slot Attention-Based Object-Centric Learning — Do not cite my work"></i>
+<i class="w-none" title="Slot-RAE: Streamlining Object-Centric Learning via Direct Representation Auto-Encoders — Do not cite my work"></i>
+<i class="w-none" title="Rethinking Object-Centric Representations for Video Dynamics — Do not cite my work"></i>
+<i class="w-none" title="MUFASA: A Multi-Layer Framework for Slot Attention — Do not cite my work"></i>
+<i class="w-none" title="Improved Object-Centric Diffusion Learning with Registers and Contrastive Alignment — Do not cite my work"></i>
+<i class="w-none" title="Motion-Refined DINOSAUR for Unsupervised Multi-Object Discovery — Do not cite my work"></i>
+<i class="w-none" title="ROLA: real-world object-centric learning with attention optimization — Do not cite my work"></i>
+<i class="w-none" title="Compositional Video Synthesis by Temporal Object-Centric Learning — Do not cite my work"></i>
+<i class="w-none" title="Pay Attention to the Foreground in Object-Centric Learning — Do not cite my work"></i>
+<i class="w-none" title="Slot-Guided Adaptation of Pre-trained Diffusion Models for Object-Centric Learning and Compositional Generation — Do not cite my work"></i>
+<i class="w-none" title="Object-Centric Pretraining via Target Encoder Bootstrapping — Do not cite my work"></i>
+<i class="w-none" title="Dreamweaver: Learning Compositional World Models from Pixels — Do not cite my work"></i>
+        </div>
+        <div class="wf-legend">
+          <span><i class="w-built"></i><strong>7</strong> Directly built on my work (also benchmark)</span>
+          <span><i class="w-bench"></i><strong>5</strong> Benchmark against my methods only</span>
+          <span><i class="w-cite"></i><strong>4</strong> Cite my work only</span>
+          <span><i class="w-none"></i><strong>13</strong> Do not cite my work</span>
+        </div>
+        <div class="wf-math">
+          <strong>Reading the overlapping totals:</strong>
+          <strong>12 of 29</strong> (= 7 built on + 5 benchmark only) evaluate against my methods in their result tables &nbsp;·&nbsp;
+          <strong>16 of 29</strong> (= 7 + 5 + 4) cite my work &nbsp;·&nbsp;
+          <strong>8 of those 16</strong> cite three or more of my papers.
+        </div>
+      </div>
+
+      <div class="panel" style="margin-bottom:0">
+        <h3>Most-cited 2025–2026 method papers (self-citations excluded)</h3>
+        <p class="panel-sub">OpenAlex snapshot, 20 Dec 2026. “External citations” removes every citing paper sharing an author with the cited paper, applied identically across all 37 papers. Note that absolute numbers reflect a 1–2 year citation window. OpenAlex lags on very recent late-2026 arXiv preprints, OpenReview submissions, and university theses, so its external counts (<em>MetaSlot</em> 13, <em>DIAS</em> 11, <em>RandSF.Q</em> 6) sit slightly below the manually audited appendix counts in Section 06 (16, 14, and 7 respectively as of 20 Dec 2026).</p>
+        <div class="tscroll" style="margin-top:12px">
+          <table>
+            <thead>
+              <tr><th style="width:76px">Rank</th><th>Paper</th><th class="num">External citations</th><th class="num">All citations</th></tr>
+            </thead>
+            <tbody>
+              <tr class="row-me"><td class="num rank">1</td><td><div class="ptitle">MetaSlot: Break Through the Fixed Number of Slots in Object-Centric Learning</div><div class="sub-role">Led by me · conceived &amp; supervised (corresponding author)</div></td><td class="num strong">13</td><td class="num muted">16</td></tr>
+<tr class="row-me"><td class="num rank">2<span class=tie>tie</span></td><td><div class="ptitle">Slot Attention with Re-Initialization and Self-Distillation</div><div class="sub-role">My paper · first author</div></td><td class="num strong">11</td><td class="num muted">17</td></tr>
+<tr><td class="num rank">2<span class=tie>tie</span></td><td><div class="ptitle">Slot-Guided Adaptation of Pre-trained Diffusion Models for Object-Centric Learning and Compositional Generation</div></td><td class="num strong">11</td><td class="num muted">11</td></tr>
+<tr><td class="num rank">4</td><td><div class="ptitle">Dreamweaver: Learning Compositional World Models from Pixels</div></td><td class="num strong">8</td><td class="num muted">9</td></tr>
+<tr class="row-me"><td class="num rank">5<span class=tie>tie</span></td><td><div class="ptitle">Predicting Video Slot Attention Queries from Random Slot-Feature Pairs</div><div class="sub-role">My paper · first author</div></td><td class="num strong">6</td><td class="num muted">11</td></tr>
+<tr><td class="num rank">5<span class=tie>tie</span></td><td><div class="ptitle">Pay Attention to the Foreground in Object-Centric Learning</div></td><td class="num strong">6</td><td class="num muted">8</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <details class="archive" style="margin-top:14px">
+          <summary>Show ranks 7–8 (tie at 5 external citations)</summary>
+          <div class="tscroll">
+            <table>
+              <thead>
+                <tr><th style="width:76px">Rank</th><th>Paper</th><th class="num">External citations</th><th class="num">All citations</th></tr>
+              </thead>
+              <tbody><tr><td class="num rank">7<span class=tie>tie</span></td><td><div class="ptitle">Improved Object-Centric Diffusion Learning with Registers and Contrastive Alignment</div></td><td class="num strong">5</td><td class="num muted">5</td></tr>
+<tr><td class="num rank">7<span class=tie>tie</span></td><td><div class="ptitle">From Vicious to Virtuous Cycles: Synergistic Representation Learning for Unsupervised Video Object-Centric Learning</div></td><td class="num strong">5</td><td class="num muted">8</td></tr></tbody>
+            </table>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 03: OPEN SCIENCE & INFRASTRUCTURE -->
+  <section class="sec alt" id="open">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">Section 03 · Reproducibility &amp; Fair Benchmarking</span>
+        <h2>Every published model — including seven re-trained baselines — can be audited across three random seeds</h2>
+        <p class="lede">Comparisons in this field usually set side by side results obtained with different backbones, input resolutions and training budgets. Like calibrating instruments under identical laboratory conditions, I re-trained seven baselines inside one unified pipeline so performance differences reflect the method rather than backbone size or training budget.</p>
+      </div>
+
+      <div class="stat-strip" style="background:var(--bg)">
+        <div class="stat-cell"><b>328</b><span>Downloadable trained checkpoints allowing re-evaluation without retraining</span></div>
+        <div class="stat-cell"><b>305</b><span>Individual training logs (one per seed) showing full optimization trajectories</span></div>
+        <div class="stat-cell"><b>7</b><span>Competing baselines re-trained under one recipe (115 of the 328 checkpoints)</span></div>
+        <div class="stat-cell"><b>8 <small style="font-size:16px;font-weight:500;color:#52606D">(~1,100 dl)</small></b><span>Converted benchmark datasets ready to use; GitHub peak-file download count (archive counts verifiable via links below)</span></div>
+      </div>
+
+      <div class="two-col">
+        <div class="panel">
+          <h3>Standardizing seven heterogeneous baselines</h3>
+          <p class="panel-sub">Original papers varied in visual backbone, image resolution, and step count. In my codebase every comparison shares one setup.</p>
+          <div class="tscroll" style="margin-top:10px">
+            <table>
+              <thead><tr><th>Baseline</th><th>Original paper setup</th><th>In my codebase</th></tr></thead>
+              <tbody><tr><td><strong>DINOSAUR</strong></td><td class="muted">DINO ViT-B/8 or B/16; 500k steps, batch 64</td><td>DINOv2 ViT-S/14, 256→224 px, same augmentation, optimiser &amp; step budget, 3 seeds</td></tr>
+<tr><td><strong>SLATE</strong></td><td class="muted">Pixel dVAE; no pretrained backbone</td><td>DINOv2 ViT-S/14, 256→224 px, same augmentation, optimiser &amp; step budget, 3 seeds</td></tr>
+<tr><td><strong>STEVE</strong></td><td class="muted">Pixel CNN; 64 or 128 px frames</td><td>DINOv2 ViT-S/14, 256→224 px, same augmentation, optimiser &amp; step budget, 3 seeds</td></tr>
+<tr><td><strong>SlotDiffusion</strong></td><td class="muted">DINO ViT-B/8; 128 or 224 px</td><td>DINOv2 ViT-S/14, 256→224 px, same augmentation, optimiser &amp; step budget, 3 seeds</td></tr>
+<tr><td><strong>SPOT</strong></td><td class="muted">DINO ViT-B/16; two-stage training, 50–560 epochs</td><td>DINOv2 ViT-S/14, 256→224 px, same augmentation, optimiser &amp; step budget, 3 seeds</td></tr>
+<tr><td><strong>VideoSAUR</strong></td><td class="muted">ViT-B/16; 200k steps, batch 64</td><td>DINOv2 ViT-S/14, 256→224 px, same augmentation, optimiser &amp; step budget, 3 seeds</td></tr>
+<tr><td><strong>SlotContrast</strong></td><td class="muted">DINOv2 ViT-S/14 or B/14; 336 px</td><td>DINOv2 ViT-S/14, 256→224 px, same augmentation, optimiser &amp; step budget, 3 seeds</td></tr></tbody>
+            </table>
+          </div>
+          <p class="note">Original settings reflect each baseline’s published paper (SlotDiffusion backbone as noted in the VQ-VFM-OCL README).</p>
+        </div>
+
+        <div class="panel">
+          <h3>Public GitHub repositories &amp; releases</h3>
+          <p class="panel-sub">Counted from file lists inside each GitHub release archive (per-seed artifacts verifiable directly via links).</p>
+          <div class="tscroll" style="margin-top:10px">
+            <table>
+              <thead><tr><th>Repository</th><th>Released methods &amp; baselines</th><th>Datasets</th><th class="num">Seeds</th></tr></thead>
+              <tbody><tr><td><a href="https://github.com/Genera1Z/VQ-VFM-OCL" target="_blank" rel="noopener">VQ-VFM-OCL</a><div class="sub-role">ACM MM 2025</div></td><td>VQ-VFM-OCL (3 variants); DINOSAUR, SLATE, STEVE, SlotDiffusion</td><td class="muted">ClevrTex, COCO, VOC, MOVi-D</td><td class="num seed3">42, 43, 44</td></tr>
+<tr><td><a href="https://github.com/Genera1Z/DIAS" target="_blank" rel="noopener">DIAS</a><div class="sub-role">ACM MM 2025</div></td><td>DIAS</td><td class="muted">ClevrTex, COCO, VOC</td><td class="num seed3">42, 43, 44</td></tr>
+<tr><td><a href="https://github.com/Genera1Z/RandSF.Q" target="_blank" rel="noopener">RandSF.Q</a><div class="sub-role">AAAI 2026</div></td><td>RandSF.Q (2 variants); VideoSAUR, SlotContrast; recognition heads</td><td class="muted">MOVi-C, MOVi-E, YTVIS-HQ, YTVIS-2022</td><td class="num seed3">42, 43, 44</td></tr>
+<tr><td><a href="https://github.com/Genera1Z/SmoothSA" target="_blank" rel="noopener">SmoothSA</a><div class="sub-role">ICML 2026</div></td><td>SmoothSA (image &amp; video); SPOT; recognition heads</td><td class="muted">ClevrTex, COCO, VOC, MOVi-C, MOVi-E, YTVIS</td><td class="num seed3">42, 43, 44</td></tr>
+<tr><td><a href="https://github.com/Genera1Z/ICC" target="_blank" rel="noopener">ICC</a><div class="sub-role">BMVC 2026</div></td><td>RandSF.Q + ICC, SmoothSA + ICC</td><td class="muted">MOVi-C, MOVi-E, YTVIS-HQ</td><td class="num seed3">42, 43, 44</td></tr>
+<tr><td><a href="https://github.com/Genera1Z/xSSC" target="_blank" rel="noopener">xSSC</a><div class="sub-role">Under review</div></td><td>RandSF.Q + xSSC, SmoothSA + xSSC</td><td class="muted">MOVi-C, MOVi-E, YTVIS</td><td class="num seed3">42, 43, 44</td></tr>
+<tr><td><a href="https://github.com/Genera1Z/MultiScaleFusion" target="_blank" rel="noopener">MultiScaleFusion</a><div class="sub-role">ICLR 2025</div></td><td>SLATE-MSF, SlotDiffusion-MSF</td><td class="muted">COCO</td><td class="num muted">1 seed</td></tr>
+<tr><td><a href="https://github.com/Genera1Z/GroupedDiscreteRepresentation" target="_blank" rel="noopener">GroupedDiscreteRepresentation</a><div class="sub-role">ECML PKDD 2025</div></td><td>SLATE-GDR, SlotDiffusion-GDR</td><td class="muted">COCO</td><td class="num muted">1 seed</td></tr></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 04: PEER COMPARISON -->
+  <section class="sec" id="peers">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">Section 04 · Empirical Comparison Within Fixed Scope</span>
+        <h2>Artifact-release practices across the 37 method papers (2025–2026)</h2>
+        <p class="lede">Share of papers in each group whose public repository releases code, trained checkpoints, training logs, and 3-seed artifacts. Peers are anonymized because the purpose is illustrating field-wide norms, not ranking named colleagues.</p>
+      </div>
+
+      <div class="callout neutral">
+        <strong>Accounting for all 37 papers (no hidden gap):</strong>
+        <strong>6</strong> my first-author papers + <strong>2</strong> other papers carrying my name (including <em>MetaSlot</em>, conceived and supervised by me as corresponding author) + <strong>7</strong> external papers directly built on my work + <strong>22</strong> independent external papers = <strong>37 total</strong>.
+      </div>
+
+      <div class="panel">
+        <h3>Release rate by paper group</h3>
+        <div class="cmp-grid"><div class="met"><h4>Public code</h4><div class="bars"><div class="brow"><em>My first-author papers (6)</em><div class="trk"><div class="fill f2" style="width:100.00%"></div></div><span class="bval">100% <small>(6/6)</small></span></div><div class="brow"><em>Built on my work (7)</em><div class="trk"><div class="fill f1" style="width:71.43%"></div></div><span class="bval">71% <small>(5/7)</small></span></div><div class="brow"><em>Independent other papers (22)</em><div class="trk"><div class="fill f0" style="width:50.00%"></div></div><span class="bval">50% <small>(11/22)</small></span></div></div></div>
+<div class="met"><h4>Trained checkpoints</h4><div class="bars"><div class="brow"><em>My first-author papers (6)</em><div class="trk"><div class="fill f2" style="width:100.00%"></div></div><span class="bval">100% <small>(6/6)</small></span></div><div class="brow"><em>Built on my work (7)</em><div class="trk"><div class="fill f1" style="width:57.14%"></div></div><span class="bval">57% <small>(4/7)</small></span></div><div class="brow"><em>Independent other papers (22)</em><div class="trk"><div class="fill f0" style="width:27.27%"></div></div><span class="bval">27% <small>(6/22)</small></span></div></div></div>
+<div class="met"><h4>Training logs</h4><div class="bars"><div class="brow"><em>My first-author papers (6)</em><div class="trk"><div class="fill f2" style="width:100.00%"></div></div><span class="bval">100% <small>(6/6)</small></span></div><div class="brow"><em>Built on my work (7)</em><div class="trk"><div class="fill f1" style="width:0.00%"></div></div><span class="bval">0% <small>(0/7)</small></span></div><div class="brow"><em>Independent other papers (22)</em><div class="trk"><div class="fill f0" style="width:0.00%"></div></div><span class="bval">0% <small>(0/22)</small></span></div></div></div>
+<div class="met"><h4>3-seed artifacts</h4><div class="bars"><div class="brow"><em>My first-author papers (6)</em><div class="trk"><div class="fill f2" style="width:100.00%"></div></div><span class="bval">100% <small>(6/6)</small></span></div><div class="brow"><em>Built on my work (7)</em><div class="trk"><div class="fill f1" style="width:28.57%"></div></div><span class="bval">29% <small>(2/7)</small></span></div><div class="brow"><em>Independent other papers (22)</em><div class="trk"><div class="fill f0" style="width:0.00%"></div></div><span class="bval">0% <small>(0/22)</small></span></div></div></div></div>
+        <p class="note">No independent paper (0 of 22) releases training logs or 3-seed checkpoints. The only other two papers in the 37-paper scope with 3-seed checkpoints (<em>DSSA</em> and <em>Semantic Slots</em>) are both built on my codebase.</p>
+      </div>
+
+      <div class="panel" style="margin-bottom:0">
+        <h3>First-author output &amp; release summary (28 unique first authors)</h3>
+        <p class="panel-sub">Grouped to show all authors with 2+ first-author papers in the 37-paper scope, plus the remaining 23 authors (1 paper each). “Built on my work” counts papers running my code, checkpoints, recipe, or modules.</p>
+        <div class="tscroll" style="margin-top:10px">
+          <table>
+            <thead>
+              <tr><th>First author</th><th class="num">Papers</th><th class="num">Code</th><th class="num">Ckpt</th><th class="num">Logs</th><th class="num">3 seeds</th><th class="num">Built on mine</th></tr>
+            </thead>
+            <tbody><tr class="row-me"><td><strong>Rongzhen Zhao (me)</strong></td><td class="num strong">6</td><td class="num">6</td><td class="num">6</td><td class="num">6</td><td class="num">6</td><td class="num zero">—</td></tr>
+<tr class=""><td><strong>Researcher A</strong> <span class="tiny-note">(SSync)</span></td><td class="num strong">2</td><td class="num">2</td><td class="num">2</td><td class="num zero">0</td><td class="num zero">0</td><td class="num">1</td></tr>
+<tr class=""><td><strong>Researcher B</strong></td><td class="num strong">2</td><td class="num">2</td><td class="num zero">0</td><td class="num zero">0</td><td class="num zero">0</td><td class="num">1</td></tr>
+<tr class=""><td><strong>Researcher C</strong></td><td class="num strong">2</td><td class="num zero">0</td><td class="num zero">0</td><td class="num zero">0</td><td class="num zero">0</td><td class="num zero">0</td></tr>
+<tr class=""><td><strong>Researcher D</strong></td><td class="num strong">2</td><td class="num zero">0</td><td class="num zero">0</td><td class="num zero">0</td><td class="num zero">0</td><td class="num zero">0</td></tr>
+<tr class="row-rest"><td>23 other authors (1 paper each)</td><td class="num">23</td><td class="num">14</td><td class="num">9</td><td class="num zero">0</td><td class="num">2</td><td class="num">5</td></tr></tbody>
+          </table>
+        </div>
+        <p class="note">Researcher A authored <em>SSync</em> (ECCV 2026), which runs on my <em>RandSF.Q</em> code and protocol. The two 3-seed releases in the bottom row are <em>DSSA</em> (ACM MM 2026) and <em>Semantic Slots</em> (BMVC 2026), both built on my codebase. This table counts first-author output only; it excludes the 2 papers carrying my name where I was not first author (including <em>MetaSlot</em>, led as corresponding author), both of which appear in the 37-paper scope totals above.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 05: ROBUSTNESS ACROSS SCOPES -->
+  <section class="sec alt" id="scopes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">Section 05 · Scope-Sensitivity Check</span>
+        <h2>Does the pattern hold when the field boundary is drawn much wider?</h2>
+        <p class="lede">Any single-subfield boundary can invite skepticism. Below are the same counts expanded from the 37 core method papers up to all 253 listed slot-attention OCL papers (2020–2026). Widening the denominator lowers share percentages as expected, while the first-author output lead and multi-seed reproducibility gap hold in every row.</p>
+      </div>
+
+      <div class="panel" style="margin-bottom:0; background:var(--bg)">
+        <div class="tscroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Field scope (cumulative)</th>
+                <th class="num">Papers</th>
+                <th class="num">Led / with my name</th>
+                <th class="num">My 1st-author / next</th>
+                <th class="num">External citing</th>
+                <th class="num">Built on / bench only</th>
+                <th class="num">Others: logs / 3 seeds</th>
+              </tr>
+            </thead>
+            <tbody><tr class="row-me"><td>Slot-attention OCL method papers, 2025–2026 <span class="tag tag-em">Default scope</span></td><td class="num">37</td><td class="num">7 / 8 <small class="muted">(19%)</small></td><td class="num strong">6 / 2</td><td class="num">16 of 29 <small class="muted">(55%)</small></td><td class="num">7 / 5</td><td class="num">0 / 0 <small class="muted">of 22</small></td></tr>
+<tr><td>+ new-setting papers, 2025–2026</td><td class="num">54</td><td class="num">7 / 9 <small class="muted">(13%)</small></td><td class="num strong">6 / 3</td><td class="num">18 of 45 <small class="muted">(40%)</small></td><td class="num">7 / 5</td><td class="num">0 / 0 <small class="muted">of 38</small></td></tr>
+<tr><td>+ analysis papers, 2025–2026</td><td class="num">65</td><td class="num">8 / 10 <small class="muted">(12%)</small></td><td class="num strong">6 / 4</td><td class="num">21 of 55 <small class="muted">(38%)</small></td><td class="num">9 / 5</td><td class="num">0 / 0 <small class="muted">of 46</small></td></tr>
+<tr><td>All listed slot-attention OCL papers, 2025–2026 (incl. applications)</td><td class="num">132</td><td class="num">8 / 10 <small class="muted">(6%)</small></td><td class="num strong">6 / 5</td><td class="num">27 of 122 <small class="muted">(22%)</small></td><td class="num">10 / 5</td><td class="num">1 / 0 <small class="muted">of 112</small></td></tr>
+<tr><td>All listed papers since my first paper (Oct 2024)</td><td class="num">144</td><td class="num">10 / 12 <small class="muted">(7%)</small></td><td class="num strong">8 / 5</td><td class="num">28 of 132 <small class="muted">(21%)</small></td><td class="num">10 / 6</td><td class="num">2 / 0 <small class="muted">of 122</small></td></tr>
+<tr><td>The whole field, 2020–2026</td><td class="num">253</td><td class="num">10 / 12 <small class="muted">(4%)</small></td><td class="num strong">8 / 5</td><td class="num">28 of 241 <small class="muted">(12%)</small></td><td class="num">10 / 6</td><td class="num">2 / 0 <small class="muted">of 231</small></td></tr></tbody>
+          </table>
+        </div>
+        <p class="note">
+          <strong>Definitions:</strong> “Led by me” = first or corresponding author (each conceived by me, including the method). “Others” excludes papers with my name and papers built on my work. Field membership requires that the paper’s own method uses Slot Attention (or a direct variant) to learn object slots, or analyzes such models. Dates reflect first public versions.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 06: FULL AUDITABLE APPENDIX -->
+  <section class="sec" id="audit">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">Section 06 · Full Auditable Appendix</span>
+        <h2>All 46 external papers citing my object-centric work (across all fields)</h2>
+        <p class="lede">Ordered from deepest reuse down. Every accessible paper was inspected in full (method, implementation details, appendix, acknowledgements) and its repository checked; <strong>38 entries include verbatim evidence excerpts</strong> (plus 2 record notes) you can expand directly below. <strong>†</strong> marks papers I led as corresponding author with a supervised Master’s student (<em>MetaSlot</em>; <em>OC-VTP</em>, co-first author).</p>
+      </div>
+
+      <div class="controls">
+        <div class="flt" id="flt" role="group" aria-label="Filter citing papers">
+          <button type="button" data-f="" aria-pressed="false">All <span class="fc">46</span></button>
+<button type="button" data-f="beyond" aria-pressed="true">Go beyond citing <span class="fc">21</span></button>
+<button type="button" data-f="built" aria-pressed="false">Directly built on my work <span class="fc">14</span></button>
+<button type="button" data-f="code" aria-pressed="false">· Runs code / ckpt <span class="fc">9</span></button>
+<button type="button" data-f="module" aria-pressed="false">· Reuses recipe / module <span class="fc">4</span></button>
+<button type="button" data-f="proto" aria-pressed="false">· Follows protocol <span class="fc">1</span></button>
+<button type="button" data-f="base" aria-pressed="false">Benchmarks only <span class="fc">7</span></button>
+<button type="button" data-f="cite" aria-pressed="false">Cites only <span class="fc">25</span></button>
+<button type="button" data-f="core" aria-pressed="false">In 37-paper scope <span class="fc">16</span></button>
+        </div>
+        <div class="tools-right">
+          <input type="search" id="qsearch" class="search-in" placeholder="Search title, author, venue, quote…" aria-label="Search citing papers">
+          <button type="button" class="ghost-btn" id="toggle-quotes">Expand all excerpts</button>
+        </div>
+      </div>
+      <p class="count-line" id="count-line">Showing 21 of 46 papers (filtered to: Go beyond citing).</p>
+
+      <div class="panel" style="padding:10px 18px; margin-bottom:0">
+        <div class="tscroll">
+          <table>
+            <thead>
+              <tr>
+                <th class="num" style="width:88px">Date <span style="display:block;font-weight:400;font-size:10.5px;color:var(--muted)">(public / venue)</span></th>
+                <th style="min-width:290px">Paper &amp; evidence excerpt</th>
+                <th style="min-width:120px">Venue</th>
+                <th style="min-width:155px">Research area</th>
+                <th style="min-width:105px">Cites my</th>
+                <th style="min-width:210px">How it uses my work</th>
+              </tr>
+            </thead>
+            <tbody id="ct">
+              <tr class="citer-row built-row" data-tier="code" data-inu="1" data-search="isee: object permanence through self-supervision pramish paudel, ajad chhatkuli, luc van gool et al. arxiv slot-attention ocl method randsf.q rethinking tc smoothsa runs my randsf.q code as its main baseline on new benchmarks randsf.q (zhao et al., 2026a) predicts the next frame&#x27;s slot-attention queries... we run the authors&#x27; code with a la-cater configuration of our own."><td class="num date-col">2026-10</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2610.01201" target="_blank" rel="noopener">iSEE: Object Permanence Through Self-Supervision</a></div><div class="pauth">Pramish Paudel, Ajad Chhatkuli, Luc Van Gool et al.</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Sec. 4.1 Baselines:</strong> RandSF.Q (Zhao et al., 2026a) predicts the next frame&#x27;s slot-attention queries... We run the authors&#x27; code with a LA-CATER configuration of our own.</div></details></td><td class="venue-col">arXiv <span class="tag tag-scope" title="Inside the 37-paper core method scope">Core 37</span></td><td class="area-col muted">Slot-attention OCL method</td><td class="cites-col">RandSF.Q, Rethinking TC, SmoothSA</td><td class="use-col"><span class="tier-pill tp-code">Runs code / ckpt</span><span class="tier-pill tp-rt">In result tables</span><div class="use-desc">Runs my released RandSF.Q code as its main baseline on new benchmarks (LA-CATER evaluation, not an architecture fork)</div></td></tr>
+<tr class="citer-row built-row" data-tier="code" data-inu="1" data-search="selective synergistic learning for video object-centric learning wonjun moon, jae‐pil heo eccv 2026 slot-attention ocl method msf metaslot randsf.q plugs into randsf.q using my official code and scripts; randsf.q protocol for tab. 3, we followed randsf.q [20]. we use dinov2-small for all datasets to process 224 × 224 images, and trained for 50000 iterations"><td class="num date-col">2026-09</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2606.15527" target="_blank" rel="noopener">Selective Synergistic Learning for Video Object-Centric Learning</a></div><div class="pauth">WonJun Moon, Jae‐Pil Heo</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Appendix 6 Training Details:</strong> for Tab. 3, we followed RandSF.Q [20]. We use DINOv2-Small for all datasets to process 224 × 224 images, and trained for 50000 iterations</div></details></td><td class="venue-col">ECCV 2026 <span class="tag tag-scope" title="Inside the 37-paper core method scope">Core 37</span></td><td class="area-col muted">Slot-attention OCL method</td><td class="cites-col">MSF, MetaSlot, RandSF.Q</td><td class="use-col"><span class="tier-pill tp-code">Runs code / ckpt</span><span class="tier-pill tp-rt">In result tables</span><div class="use-desc">Plugs into RandSF.Q using my official code and scripts; RandSF.Q protocol</div></td></tr>
+<tr class="citer-row built-row" data-tier="code" data-inu="1" data-search="qasa: quality-guided k-adaptive slot attention for unsupervised object-centric learning tianran ouyang, xingping dong, jing zhang et al. eccv 2026 slot-attention ocl method dias msf metaslot trains metaslot† with its official code; uses its released checkpoint dinosaur [33] and metaslot [26] are trained with their official code."><td class="num date-col">2026-09</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2601.12936" target="_blank" rel="noopener">QASA: Quality-Guided K-Adaptive Slot Attention for Unsupervised Object-Centric Learning</a></div><div class="pauth">Tianran Ouyang, Xingping Dong, Jing Zhang et al.</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Table 3 caption:</strong> DINOSAUR [33] and MetaSlot [26] are trained with their official code.<br><strong>Figure 3 caption (arXiv v2):</strong> The MetaSlot examples of AdaSlot [16] and MetaSlot [26] are generated using the released checkpoint.</div></details></td><td class="venue-col">ECCV 2026 <span class="tag tag-scope" title="Inside the 37-paper core method scope">Core 37</span></td><td class="area-col muted">Slot-attention OCL method</td><td class="cites-col">DIAS, MSF, MetaSlot</td><td class="use-col"><span class="tier-pill tp-code">Runs code / ckpt</span><span class="tier-pill tp-rt">In result tables</span><div class="use-desc">Trains MetaSlot† with its official code and generates qualitative examples from its released checkpoint</div></td></tr>
+<tr class="citer-row built-row" data-tier="code" data-inu="1" data-search="ssr: similarity-shift refinement for training-free object-centric masks xiaoqian lu, g.f. guo arxiv slot-attention ocl method dias randsf.q smoothsa refines my released checkpoints of 10 models over 3 seeds without retraining (source inferred from the identical model set) we evaluate slate, dinosaur, slotdiffusion, spot, dias (zhao et al. 2025), and smoothsai... videosaur, slotcontrast, randsf.q (zhao et al. 2026a), and smoothsav"><td class="num date-col">2026-08</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2608.01103" target="_blank" rel="noopener">SSR: Similarity-Shift Refinement for Training-Free Object-Centric Masks</a></div><div class="pauth">Xiaoqian Lu, G.F. Guo</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Sec. 5 Base Models:</strong> we evaluate SLATE, DINOSAUR, SlotDiffusion, SPOT, DIAS (Zhao et al. 2025), and SmoothSAi... VideoSAUR, SlotContrast, RandSF.Q (Zhao et al. 2026a), and SmoothSAv</div></details></td><td class="venue-col">arXiv <span class="tag tag-scope" title="Inside the 37-paper core method scope">Core 37</span></td><td class="area-col muted">Slot-attention OCL method</td><td class="cites-col">DIAS, RandSF.Q, SmoothSA</td><td class="use-col"><span class="tier-pill tp-code">Runs code / ckpt</span><span class="tier-pill tp-rt">In result tables</span> <span class="tag tag-amb">Source inferred</span><div class="use-desc">Refines my released checkpoints of 10 models over 3 seeds without retraining (source inferred from the identical model set)</div></td></tr>
+<tr class="citer-row built-row" data-tier="code" data-inu="1" data-search="dual-state slot attention: decoupling appearance and identity for video object-centric learning sieu tran, duc nguyen, hao vo et al. acm multimedia 2026 slot-attention ocl method dias randsf.q smoothsa built on my randsf.q / vq-vfm-ocl codebase: datasets, recipe, transitioner, protocol and baselines this repo is built upon randsf.q (aaai 2026) and its codebase vq-vfm-ocl. we thank the authors for releasing their code, converted datasets and baseline implementations"><td class="num date-col">2026-06</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2606.12601" target="_blank" rel="noopener">Dual-State Slot Attention: Decoupling Appearance and Identity for Video Object-Centric Learning</a></div><div class="pauth">Sieu Tran, Duc Nguyen, Hao Vo et al.</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>GitHub readme:</strong> This repo is built upon RandSF.Q (AAAI 2026) and its codebase VQ-VFM-OCL. We thank the authors for releasing their code, converted datasets and baseline implementations</div></details></td><td class="venue-col">ACM Multimedia 2026 <span class="tag tag-scope" title="Inside the 37-paper core method scope">Core 37</span></td><td class="area-col muted">Slot-attention OCL method</td><td class="cites-col">DIAS, RandSF.Q, SmoothSA</td><td class="use-col"><span class="tier-pill tp-code">Runs code / ckpt</span><span class="tier-pill tp-rt">In result tables</span><div class="use-desc">Built on my RandSF.Q / VQ-VFM-OCL codebase: datasets, recipe, transitioner, protocol and baselines</div></td></tr>
+<tr class="citer-row built-row" data-tier="code" data-inu="0" data-search="evaluating object-centric models beyond object discovery krishnakant singh, simone schaub-meyer, stefan roth icml 2026 slot-attention ocl: application, analysis or new setting metaslot vq-vfm-ocl evaluates vq-vfm-ocl from its released checkpoints whenever available, we use the authors&#x27; released checkpoints; stablelsd and dinosaur are retrained from scratch using their official scripts."><td class="num date-col">2026-07</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2602.07532" target="_blank" rel="noopener">Evaluating Object-Centric Models beyond Object Discovery</a></div><div class="pauth">Krishnakant Singh, Simone Schaub-Meyer, Stefan Roth</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Sec. 4 Baselines:</strong> Whenever available, we use the authors&#x27; released checkpoints; StableLSD and DINOSAUR are retrained from scratch using their official scripts.</div></details></td><td class="venue-col">ICML 2026</td><td class="area-col muted">Slot-attention OCL: application, analysis or new setting</td><td class="cites-col">MetaSlot, VQ-VFM-OCL</td><td class="use-col"><span class="tier-pill tp-code">Runs code / ckpt</span><span class="tier-pill tp-rt">In result tables</span><div class="use-desc">Evaluates VQ-VFM-OCL from its released checkpoints</div></td></tr>
+<tr class="citer-row built-row" data-tier="code" data-inu="0" data-search="a hyperbolic perspective on hierarchical structure in object-centric scene representations neelu madan, alex pujol, andreas møgelmose et al. cvpr 2026 workshops slot-attention ocl: application, analysis or new setting dias vq-vfm-ocl extracts slots with the spot implementation, configs and pretrained models from my smoothsa repository spot slots were extracted using the spot implementation and configuration from smoothsa."><td class="num date-col">2026-06</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2603.14022" target="_blank" rel="noopener">A Hyperbolic Perspective on Hierarchical Structure in Object-Centric Scene Representations</a></div><div class="pauth">Neelu Madan, Alex Pujol, Andreas Møgelmose et al.</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>GitHub NeeluMadan/HHS README:</strong> SPOT slots were extracted using the SPOT implementation and configuration from SmoothSA.</div></details></td><td class="venue-col">CVPR 2026 Workshops</td><td class="area-col muted">Slot-attention OCL: application, analysis or new setting</td><td class="cites-col">DIAS, VQ-VFM-OCL</td><td class="use-col"><span class="tier-pill tp-code">Runs code / ckpt</span> <span class="tag tag-amb">Collaborator</span><div class="use-desc">Extracts slots with the SPOT implementation, configs and pretrained models from my SmoothSA repository</div></td></tr>
+<tr class="citer-row built-row" data-tier="code" data-inu="0" data-search="measured once: how far do visual-token reduction speedups travel across hardware? syed ahad, safi haider rizvi, muhammad rizwan tahir et al. arxiv other field oc-vtp uses oc-vtp† released pruner checkpoint no-vlm-training evaluation rule we admit a method if it needs no training of the target vlm (a released pruner checkpoint, as oc-vtp&#x27;s, is permitted)"><td class="num date-col">2026-12</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2612.01766" target="_blank" rel="noopener">Measured Once: How Far Do Visual-Token Reduction Speedups Travel Across Hardware?</a></div><div class="pauth">Syed Ahad, Safi Haider Rizvi, Muhammad Rizwan Tahir et al.</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Sec. 4, reproduction audit:</strong> “Where the released code takes a token count or ratio (DivPrune, VisionZip, ZOO-Prune, OC-VTP, SparseVLM), 14 of 15 rows reproduce, within 0.02 to 1.54 points of ours (the fifteenth, OC-VTP at 64 tokens, is 3.10 away).”</div></details></td><td class="venue-col">arXiv</td><td class="area-col muted">Other field</td><td class="cites-col">OC-VTP</td><td class="use-col"><span class="tier-pill tp-code">Runs code / ckpt</span><span class="tier-pill tp-rt">In result tables</span><div class="use-desc">Re-runs OC-VTP†’s released code and pruner checkpoint in an independent cross-hardware reproduction audit</div></td></tr>
+<tr class="citer-row built-row" data-tier="code" data-inu="1" data-search="semantic slots for video object-centric learning khalil sabri, guillaume-alexandre bilodeau, nicolas saunier et al. bmvc 2026 slot-attention ocl method randsf.q forked from randsf.q: runs on my codebase, datasets, configs and seeds this repository is a fork of randsf.q by rongzhen zhao."><td class="num date-col">2026-11</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2608.21636" target="_blank" rel="noopener">Semantic Slots for Video Object-Centric Learning</a></div><div class="pauth">Khalil Sabri, Guillaume-Alexandre Bilodeau, Nicolas Saunier et al.</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>GitHub README, Code:</strong> This repository is a fork of RandSF.Q by Rongzhen Zhao.</div></details></td><td class="venue-col">BMVC 2026 <span class="tag tag-scope" title="Inside the 37-paper core method scope">Core 37</span></td><td class="area-col muted">Slot-attention OCL method</td><td class="cites-col">RandSF.Q</td><td class="use-col"><span class="tier-pill tp-code">Runs code / ckpt</span><span class="tier-pill tp-rt">In result tables</span><div class="use-desc">Forked from RandSF.Q: runs on my codebase, datasets, configs and seeds</div></td></tr>
+<tr class="citer-row built-row" data-tier="module" data-inu="1" data-search="tsa: temporal slot activation for persistent object-centric video representation duc nguyen, sieu tran, hao vo et al. arxiv slot-attention ocl method metaslot randsf.q smoothsa training recipe matches my randsf.q / smoothsa configs item by item; reuses the randsf.q transitioner and smoothsa iteration schedule (code not released) runs for 3 iterations on the first frame of each clip and 1 iteration on subsequent frames (zhao et al., 2025). the temporal query transitioner tϕ follows the randsf.q transition module"><td class="num date-col">2026-06</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2606.13714" target="_blank" rel="noopener">TSA: Temporal Slot Activation for Persistent Object-Centric Video Representation</a></div><div class="pauth">Duc Nguyen, Sieu Tran, Hao Vo et al.</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Appendix D Model:</strong> runs for 3 iterations on the first frame of each clip and 1 iteration on subsequent frames (Zhao et al., 2025) <span class="muted">[i.e., SmoothSA, arXiv Aug 2025 / ICML 2026]</span>. The temporal query transitioner Tϕ follows the RandSF.Q transition module</div></details></td><td class="venue-col">arXiv <span class="tag tag-scope" title="Inside the 37-paper core method scope">Core 37</span></td><td class="area-col muted">Slot-attention OCL method</td><td class="cites-col">MetaSlot, RandSF.Q, SmoothSA</td><td class="use-col"><span class="tier-pill tp-module">Reuses recipe / module</span><span class="tier-pill tp-rt">In result tables</span><div class="use-desc">Training recipe matches my RandSF.Q / SmoothSA configs item by item; reuses the RandSF.Q transitioner and SmoothSA iteration schedule (code not released)</div></td></tr>
+<tr class="citer-row built-row" data-tier="module" data-inu="0" data-search="less vision is all you need: reducing visual context in mllms n ricciardi (supervisors l baraldi, m cornia) master&#x27;s thesis, university of modena and reggio emilia slot-attention ocl: application, analysis or new setting (master&#x27;s thesis) metaslot oc-vtp builds a metaslot†-based aggregator for mllm vision tokens; oc-vtp† as a baseline "><td class="num date-col">2025/26</td><td class="paper-col"><div class="ptitle"><a href="https://unitesi.unimore.it/handle/20.500.14251/7268" target="_blank" rel="noopener">Less Vision Is All You Need: Reducing Visual Context in MLLMs</a></div><div class="pauth">N Ricciardi (supervisors L Baraldi, M Cornia)</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Ch. 4, MetaSlot-based aggregator:</strong> “Focusing again on the Slot Attention-based aggregator provided by MetaSlot … MetaSlot with originally proposed hyperparameters is considered.” <br><strong>Ch. 4, comparison:</strong> “it is interesting to compare this configuration with one of its main competitors: the OC-VTP [11] architecture.”</div></details></td><td class="venue-col">Master&#x27;s thesis, University of Modena and Reggio Emilia</td><td class="area-col muted">Slot-attention OCL: application, analysis or new setting (master&#x27;s thesis)</td><td class="cites-col">MetaSlot, OC-VTP</td><td class="use-col"><span class="tier-pill tp-module">Reuses recipe / module</span><span class="tier-pill tp-rt">In result tables</span><div class="use-desc">Builds a MetaSlot†-based aggregator for MLLM vision tokens; OC-VTP† as a baseline</div></td></tr>
+<tr class="citer-row built-row" data-tier="module" data-inu="0" data-search="scope: support-conditioned planning for efficient image editing mohammad morsali, sergio escalera, meysam madadi arxiv other field oc-vtp adapts oc-vtp† token selection oc-vtp [16] selects context tokens to fill the remaining budget b′."><td class="num date-col">2026-12</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2612.08148" target="_blank" rel="noopener">SCOPE: Support-Conditioned Planning for Efficient Image Editing</a></div><div class="pauth">Mohammad Morsali, Sergio Escalera, Meysam Madadi</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Sec. 3.5 Plan-Guided Conditioning Pruning:</strong> OC-VTP [16] selects context tokens to fill the remaining budget B′.</div></details></td><td class="venue-col">arXiv</td><td class="area-col muted">Other field</td><td class="cites-col">OC-VTP</td><td class="use-col"><span class="tier-pill tp-module">Reuses recipe / module</span><div class="use-desc">Adapts OC-VTP† token selection</div></td></tr>
+<tr class="citer-row built-row" data-tier="module" data-inu="0" data-search="infogeo: information-theoretic object-centric learning for cross-view generalizable uav geo-localization hongyang zhang, maonnan wang, ziyao wang et al. icml 2026 slot-attention ocl: application, analysis or new setting dias adopts the dias slot-attention design we follow the design of slot attention module in (zhao et al., 2025) and apply it to our framework."><td class="num date-col">2026-07</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2605.07099" target="_blank" rel="noopener">InfoGeo: Information-Theoretic Object-Centric Learning for Cross-View Generalizable UAV Geo-Localization</a></div><div class="pauth">Hongyang Zhang, Maonnan Wang, Ziyao Wang et al.</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Sec. 3 (slot module):</strong> We follow the design of slot attention module in (Zhao et al., 2025) and apply it to our framework.</div></details></td><td class="venue-col">ICML 2026</td><td class="area-col muted">Slot-attention OCL: application, analysis or new setting</td><td class="cites-col">DIAS</td><td class="use-col"><span class="tier-pill tp-module">Reuses recipe / module</span><div class="use-desc">Adopts the DIAS slot-attention design</div></td></tr>
+<tr class="citer-row built-row" data-tier="proto" data-inu="0" data-search="maskwm: object-centric world modeling via mask-derived geometry kyungrae kang, hyunuk shin, dongwon kim et al. arxiv object-centric world model; own method uses sam 3 masks, slot-attention models (savi, videosaur) as baselines dias follows the dias protocol to train its slot-attention baselines on videosaur slots following dias [53], which trains slotformer on videosaur slots, we train the predictors of slotformer, ocvp-seq, and c-jepa on the slots of the fine-tuned videosaur"><td class="num date-col">2026-12</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2612.07627" target="_blank" rel="noopener">MaskWM: Object-Centric World Modeling via Mask-Derived Geometry</a></div><div class="pauth">Kyungrae Kang, Hyunuk Shin, Dongwon Kim et al.</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Supp. D (GS Physics baselines):</strong> Following DIAS [53], which trains SlotFormer on VideoSAUR slots, we train the predictors of SlotFormer, OCVP-Seq, and C-JEPA on the slots of the fine-tuned VideoSAUR</div></details></td><td class="venue-col">arXiv</td><td class="area-col muted">Object-centric world model; own method uses SAM 3 masks, slot-attention models (SAVi, VideoSAUR) as baselines</td><td class="cites-col">DIAS</td><td class="use-col"><span class="tier-pill tp-proto">Follows protocol</span><div class="use-desc">Follows the DIAS protocol to train its slot-attention baselines on VideoSAUR slots</div></td></tr>
+<tr class="citer-row" data-tier="base" data-inu="1" data-search="when slots compete: slot merging in object-centric learning christos chatzisavvas, panagiotis rigas, ioannis chamodrakas et al. arxiv slot-attention ocl method dias metaslot smoothsa vq-vfm-ocl metaslot† and dias as baselines while dias [50] applies clustering followed by slot reinitialization. metaslot [29] uses prototype-based deduplication"><td class="num date-col">2026-03</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2603.11246" target="_blank" rel="noopener">When Slots Compete: Slot Merging in Object-Centric Learning</a></div><div class="pauth">Christos Chatzisavvas, Panagiotis Rigas, Ioannis Chamodrakas et al.</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Sec 2 Related Work:</strong> while DIAS [50] applies clustering followed by slot reinitialization. MetaSlot [29] uses prototype-based deduplication<br><strong>Comparison table:</strong> row “DIAS<sub>image</sub> [50] ACM MM’25”, reported at 44.8 ± 9.8 and 42.8 ± 1.7 alongside the authors’ own method; MetaSlot is compared in Tab. 6.</div></details></td><td class="venue-col">arXiv <span class="tag tag-scope" title="Inside the 37-paper core method scope">Core 37</span></td><td class="area-col muted">Slot-attention OCL method</td><td class="cites-col">DIAS, MetaSlot, SmoothSA, VQ-VFM-OCL</td><td class="use-col"><span class="tier-pill tp-base">Benchmark only</span><span class="tier-pill tp-rt">In result tables</span><div class="use-desc">MetaSlot† and DIAS as baselines</div></td></tr>
+<tr class="citer-row" data-tier="base" data-inu="1" data-search="steering training trajectories in diffusion representation learning rajat rasal, avinash kori, tian xia et al. neurips 2026 slot-attention ocl method metaslot metaslot† as a baseline metaslot [51] 77.60 ± 1.10 64.20 ± 0.60 62.80 ± 0.70"><td class="num date-col">2026-12</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2607.05319" target="_blank" rel="noopener">Steering Training Trajectories in Diffusion Representation Learning</a></div><div class="pauth">Rajat Rasal, Avinash Kori, Tian Xia et al.</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Table 3 (ClevrTex):</strong> MetaSlot [51] 77.60 ± 1.10 64.20 ± 0.60 62.80 ± 0.70</div></details></td><td class="venue-col">NeurIPS 2026 <span class="tag tag-scope" title="Inside the 37-paper core method scope">Core 37</span></td><td class="area-col muted">Slot-attention OCL method</td><td class="cites-col">MetaSlot</td><td class="use-col"><span class="tier-pill tp-base">Benchmark only</span><span class="tier-pill tp-rt">In result tables</span><div class="use-desc">MetaSlot† as a baseline</div></td></tr>
+<tr class="citer-row" data-tier="base" data-inu="1" data-search="dynaproto: dynamic prototypical contrast for temporally consistent object-centric learning t ouyang, p xu, x dong et al. neurips 2026 slot-attention ocl method metaslot metaslot† compared in its main results table (full text verified directly from PDF; author check) "><td class="num date-col">2026-12</td><td class="paper-col"><div class="ptitle"><a href="https://openreview.net/forum?id=zJOsMj3Nby" target="_blank" rel="noopener">DynaProto: Dynamic Prototypical Contrast for Temporally Consistent Object-Centric Learning</a></div><div class="pauth">T Ouyang, P Xu, X Dong et al.</div></td><td class="venue-col">NeurIPS 2026 <span class="tag tag-scope" title="Inside the 37-paper core method scope">Core 37</span></td><td class="area-col muted">Slot-attention OCL method</td><td class="cites-col">MetaSlot</td><td class="use-col"><span class="tier-pill tp-base">Benchmark only</span><span class="tier-pill tp-rt">In result tables</span> <span class="tag tag-slate">PDF verified (author)</span><div class="use-desc">MetaSlot† compared in its main results table (full text verified directly from PDF; author check)</div></td></tr>
+<tr class="citer-row" data-tier="base" data-inu="1" data-search="unsupervised structural scene decomposition via foreground-aware slot attention with pseudo-mask guidance huankun sheng, ming li, yeying fan et al. acm mm 2026 slot-attention ocl method dias dias as a baseline dias [31] – – 30.1 32.8 – 42.8 44.8 –"><td class="num date-col">2026-11</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2512.02685" target="_blank" rel="noopener">Unsupervised Structural Scene Decomposition via Foreground-Aware Slot Attention with Pseudo-Mask Guidance</a></div><div class="pauth">Huankun Sheng, Ming Li, Yeying Fan et al.</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Table 1:</strong> DIAS [31] – – 30.1 32.8 – 42.8 44.8 –</div></details></td><td class="venue-col">ACM MM 2026 <span class="tag tag-scope" title="Inside the 37-paper core method scope">Core 37</span></td><td class="area-col muted">Slot-attention OCL method</td><td class="cites-col">DIAS</td><td class="use-col"><span class="tier-pill tp-base">Benchmark only</span><span class="tier-pill tp-rt">In result tables</span><div class="use-desc">DIAS as a baseline</div></td></tr>
+<tr class="citer-row" data-tier="base" data-inu="0" data-search="diffprune: differentiable information throttling for token pruning in vision-language models landi he, mingde yao, shawn young et al. arxiv other field oc-vtp oc-vtp† as a baseline baselines include ... oc-vtp [33] ... baseline scores are taken directly from the corresponding papers rather than reproduced in our environment."><td class="num date-col">2026-08</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2608.01985" target="_blank" rel="noopener">DiffPrune: differentiable information throttling for token pruning in vision-language models</a></div><div class="pauth">Landi He, Mingde Yao, Shawn Young et al.</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Sec. 4 Baselines:</strong> Baselines include ... OC-VTP [33] ... Baseline scores are taken directly from the corresponding papers rather than reproduced in our environment.</div></details></td><td class="venue-col">arXiv</td><td class="area-col muted">Other field</td><td class="cites-col">OC-VTP</td><td class="use-col"><span class="tier-pill tp-base">Benchmark only</span><span class="tier-pill tp-rt">In result tables</span><div class="use-desc">OC-VTP† as a baseline</div></td></tr>
+<tr class="citer-row" data-tier="base" data-inu="1" data-search="slotmatch: distilling object-centric representations for unsupervised video segmentation diana-nicoleta grigore, neelu madan, andreas mogelmose et al. wacv 2027 (accepted) slot-attention ocl method dias dias as a baseline in addition, we compare with a number of knowledge distillation methods, namely diod [19], dinosaur [30], and dias [36]."><td class="num date-col">2025-08</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2508.03411" target="_blank" rel="noopener">SlotMatch: Distilling Object-Centric Representations for Unsupervised Video Segmentation</a></div><div class="pauth">Diana-Nicoleta Grigore, Neelu Madan, Andreas Mogelmose et al.</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Sec 4.3 Baselines:</strong> In addition, we compare with a number of knowledge distillation methods, namely DIOD [19], DINOSAUR [30], and DIAS [36].</div></details></td><td class="venue-col">WACV 2027 (accepted) <span class="tag tag-scope" title="Inside the 37-paper core method scope">Core 37</span></td><td class="area-col muted">Slot-attention OCL method</td><td class="cites-col">DIAS</td><td class="use-col"><span class="tier-pill tp-base">Benchmark only</span><span class="tier-pill tp-rt">In result tables</span><div class="use-desc">DIAS as a baseline</div></td></tr>
+<tr class="citer-row" data-tier="base" data-inu="0" data-search="leveraging color channel independence for improved unsupervised object detection bastian jäckl, yannick metz, udo schlegel et al. arxiv slot-attention ocl method gdr gdr compared in its appendix text related work zhao et al. (2024) optimized a dinosaur model for clevrtex that does not degenerate, but its performance (fg-ari ≈ 80.0) is still far behind"><td class="num date-col">2024-12</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2412.15150" target="_blank" rel="noopener">Leveraging Color Channel Independence for Improved Unsupervised Object Detection</a></div><div class="pauth">Bastian Jäckl, Yannick Metz, Udo Schlegel et al.</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Appendix (DINOSAUR on ClevrTex):</strong> Related work Zhao et al. (2024) optimized a Dinosaur model for Clevrtex that does not degenerate, but its performance (FG-ARI ≈ 80.0) is still far behind</div></details></td><td class="venue-col">arXiv</td><td class="area-col muted">Slot-attention OCL method</td><td class="cites-col">GDR</td><td class="use-col"><span class="tier-pill tp-base">Benchmark only</span><span class="tier-pill tp-rt">In result tables</span><div class="use-desc">GDR compared in its appendix text</div></td></tr>
+<tr class="citer-row" data-tier="cite" data-inu="1" data-search="coslot: clip-level joint slot binding for video object-centric learning anonymous submission openreview submission slot-attention ocl method dias randsf.q rethinking tc smoothsa cites (full text verified directly from PDF; author check) "><td class="num date-col">2026</td><td class="paper-col"><div class="ptitle"><a href="https://openreview.net/forum?id=aP3ipuT59Y" target="_blank" rel="noopener">CoSlot: Clip-Level Joint Slot Binding for Video Object-Centric Learning</a></div><div class="pauth">anonymous submission</div></td><td class="venue-col">OpenReview submission <span class="tag tag-scope" title="Inside the 37-paper core method scope">Core 37</span></td><td class="area-col muted">Slot-attention OCL method</td><td class="cites-col">DIAS, RandSF.Q, Rethinking TC, SmoothSA</td><td class="use-col"><span class="tier-pill tp-cite">Cites only</span> <span class="tag tag-slate">PDF verified (author)</span><div class="use-desc">Cites (full text verified directly from PDF; author check)</div></td></tr>
+<tr class="citer-row" data-tier="cite" data-inu="0" data-search="factor-wise homogeneity of slot-attention for continual object-centric learning ilmin kang hoyong kim seungju bang minwoo kang kangil kim icml 2026 slot-attention ocl: application, analysis or new setting dias metaslot cites"><td class="num date-col">2026-07</td><td class="paper-col"><div class="ptitle"><a href="https://icml.cc/virtual/2026/poster/62534" target="_blank" rel="noopener">Factor-Wise Homogeneity of Slot-Attention for Continual Object-Centric Learning</a></div><div class="pauth">Ilmin Kang, Hoyong Kim, Seungju Bang, Minwoo Kang, Kangil Kim</div><details class="qbox"><summary>Record note</summary><div class="qbody">ICML 2026 paper; full text read (PMLR): cites MetaSlot in related work (Google Scholar also links it to DIAS) and builds on the original Slot Attention code, so it is counted as citing only.</div></details></td><td class="venue-col">ICML 2026</td><td class="area-col muted">Slot-attention OCL: application, analysis or new setting</td><td class="cites-col">DIAS, MetaSlot</td><td class="use-col"><span class="tier-pill tp-cite">Cites only</span> <span class="tag tag-slate">Full text read</span><div class="use-desc">Cites</div></td></tr>
+<tr class="citer-row" data-tier="cite" data-inu="0" data-search="slotmemory: object-centric kv memory for streaming long-video generation weijia dou, hui li, jia-hao cui et al. arxiv slot-attention ocl: application, analysis or new setting rethinking tc xssc cites recent work that separates identity from pose or static from dynamic factors (li et al., 2026b; zhao et al., 2026b)"><td class="num date-col">2026-05</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2605.31033" target="_blank" rel="noopener">SlotMemory: Object-Centric KV Memory for Streaming Long-Video Generation</a></div><div class="pauth">Weijia Dou, Hui Li, Jia-Hao Cui et al.</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Appendix related work (object-centric):</strong> recent work that separates identity from pose or static from dynamic factors (Li et al., 2026b; Zhao et al., 2026b)</div></details></td><td class="venue-col">arXiv</td><td class="area-col muted">Slot-attention OCL: application, analysis or new setting</td><td class="cites-col">Rethinking TC, xSSC</td><td class="use-col"><span class="tier-pill tp-cite">Cites only</span><div class="use-desc">Cites</div></td></tr>
+<tr class="citer-row" data-tier="cite" data-inu="1" data-search="from vicious to virtuous cycles: synergistic representation learning for unsupervised video object-centric learning hyun seok seong, wonjun moon, jae‐pil heo iclr 2026 slot-attention ocl method dias metaslot cites metaslot (liu et al., 2025) addresses redundancy by using a codebook to prune duplicated slots."><td class="num date-col">2026-04</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2602.03390" target="_blank" rel="noopener">From Vicious to Virtuous Cycles: Synergistic Representation Learning for Unsupervised Video Object-Centric Learning</a></div><div class="pauth">Hyun Seok Seong, WonJun Moon, Jae‐Pil Heo</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Sec 2 Related Work:</strong> MetaSlot (Liu et al., 2025) addresses redundancy by using a codebook to prune duplicated slots.</div></details></td><td class="venue-col">ICLR 2026 <span class="tag tag-scope" title="Inside the 37-paper core method scope">Core 37</span></td><td class="area-col muted">Slot-attention OCL method</td><td class="cites-col">DIAS, MetaSlot</td><td class="use-col"><span class="tier-pill tp-cite">Cites only</span><div class="use-desc">Cites</div></td></tr>
+<tr class="citer-row" data-tier="cite" data-inu="0" data-search="fedvla: resource-aware sparse attention for vla inference over distributed networks gaochang xie, xiumei deng, xie renchao et al. ieee infocom 2027 other field oc-vtp cites visual-token reduction methods further reduce multimodal inference cost [33], [38]"><td class="num date-col">2026-12</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2612.16070" target="_blank" rel="noopener">FedVLA: Resource-Aware Sparse Attention for VLA Inference over Distributed Networks</a></div><div class="pauth">Gaochang Xie, Xiumei Deng, Xie Renchao et al.</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Related work:</strong> Visual-token reduction methods further reduce multimodal inference cost [33], [38]</div></details></td><td class="venue-col">IEEE INFOCOM 2027</td><td class="area-col muted">Other field</td><td class="cites-col">OC-VTP</td><td class="use-col"><span class="tier-pill tp-cite">Cites only</span><div class="use-desc">Cites</div></td></tr>
+<tr class="citer-row" data-tier="cite" data-inu="0" data-search="you only encode once: sub-pixel-shifted frames for arbitrary-scale remote sensing super-resolution with 2d gaussian splatting canjie liu, liuqian wang, qi ming et al. arxiv other field mosaic cites despite recent advances ... [.., 48, ..] (mosaic cited in a list)"><td class="num date-col">2026-11</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2611.22898" target="_blank" rel="noopener">You Only Encode Once: Sub-Pixel-Shifted Frames for Arbitrary-Scale Remote Sensing Super-Resolution with 2D Gaussian Splatting</a></div><div class="pauth">Canjie Liu, Liuqian Wang, Qi Ming et al.</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Introduction:</strong> Despite recent advances ... [.., 48, ..] (MOSAIC cited in a list)</div></details></td><td class="venue-col">arXiv</td><td class="area-col muted">Other field</td><td class="cites-col">MOSAIC</td><td class="use-col"><span class="tier-pill tp-cite">Cites only</span><div class="use-desc">Cites</div></td></tr>
+<tr class="citer-row" data-tier="cite" data-inu="0" data-search="implicit semantic slot aggregation for robust animal re-identification yu mei, ying wei icig 2026 (springer) slot-based, not verifiable dias cites naively appending randomly initialized slots to pre-trained backbones causes severe degradation due to structural conflicts with pre-trained feature manifolds"><td class="num date-col">2026-11</td><td class="paper-col"><div class="ptitle"><a href="https://doi.org/10.1007/978-981-92-7195-5_31" target="_blank" rel="noopener">Implicit Semantic Slot Aggregation for Robust Animal Re-identification</a></div><div class="pauth">Yu Mei, Ying Wei</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Springer abstract:</strong> naively appending randomly initialized slots to pre-trained backbones causes severe degradation due to structural conflicts with pre-trained feature manifolds</div></details></td><td class="venue-col">ICIG 2026 (Springer)</td><td class="area-col muted">Slot-based, not verifiable</td><td class="cites-col">DIAS</td><td class="use-col"><span class="tier-pill tp-cite">Cites only</span> <span class="tag tag-slate">Full text restricted</span><div class="use-desc">Cites</div></td></tr>
+<tr class="citer-row" data-tier="cite" data-inu="0" data-search="before explicit patch-level correspondence: a controlled audit of aggregation in cross-view assembly-state matching xinyue fang, dong huang, aoqian zhang et al. tmlr other field rethinking tc cites dynamics with explicit correspondence when identities are already preserved (li et al., 2026)"><td class="num date-col">2026-11</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2612.26035" target="_blank" rel="noopener">Before Explicit Patch-Level Correspondence: A Controlled Audit of Aggregation in Cross-View Assembly-State Matching</a></div><div class="pauth">Xinyue Fang, Dong Huang, Aoqian Zhang et al.</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Related work:</strong> dynamics with explicit correspondence when identities are already preserved (Li et al., 2026)</div></details></td><td class="venue-col">TMLR</td><td class="area-col muted">Other field</td><td class="cites-col">Rethinking TC</td><td class="use-col"><span class="tier-pill tp-cite">Cites only</span><div class="use-desc">Cites</div></td></tr>
+<tr class="citer-row" data-tier="cite" data-inu="0" data-search="object-centric differentiable logic networks for abstract visual reasoning hanne say eren, ana ezquerro, ozan özdenizci arxiv slot-attention ocl: application, analysis or new setting metaslot cites slot mechanisms [41], [42] might address."><td class="num date-col">2026-11</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2611.30736" target="_blank" rel="noopener">Object-Centric Differentiable Logic Networks for Abstract Visual Reasoning</a></div><div class="pauth">Hanne Say Eren, Ana Ezquerro, Ozan Özdenizci</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Related work / Discussion:</strong> slot mechanisms [41], [42] might address.</div></details></td><td class="venue-col">arXiv</td><td class="area-col muted">Slot-attention OCL: application, analysis or new setting</td><td class="cites-col">MetaSlot</td><td class="use-col"><span class="tier-pill tp-cite">Cites only</span><div class="use-desc">Cites</div></td></tr>
+<tr class="citer-row" data-tier="cite" data-inu="0" data-search="ricola: rigid component discovery without labels from 3d trajectories xiaojie zhang, tom fischer, viktor larsson et al. arxiv slot-attention ocl: application, analysis or new setting metaslot cites unsupervised object discovery [8, 9, 19, 27, 29, 33, 34, ...]"><td class="num date-col">2026-11</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2611.37520" target="_blank" rel="noopener">RICOLA: Rigid Component Discovery without Labels from 3D Trajectories</a></div><div class="pauth">Xiaojie Zhang, Tom Fischer, Viktor Larsson et al.</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Related work:</strong> Unsupervised object discovery [8, 9, 19, 27, 29, 33, 34, ...]</div></details></td><td class="venue-col">arXiv</td><td class="area-col muted">Slot-attention OCL: application, analysis or new setting</td><td class="cites-col">MetaSlot</td><td class="use-col"><span class="tier-pill tp-cite">Cites only</span><div class="use-desc">Cites</div></td></tr>
+<tr class="citer-row" data-tier="cite" data-inu="0" data-search="object-centric learning for part-whole hierarchies: promises, limitations, and open challenges amir mohammad karimi mamaghan, ferdinand kapl, andrea dittadi et al. arxiv slot-attention ocl: application, analysis or new setting hsa cites our results are consistent with recent hierarchical oc studies showing that the benefits of hierarchy can be strongly level- and objective-dependent [16]."><td class="num date-col">2026-11</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2611.40894" target="_blank" rel="noopener">Object-Centric Learning for Part-Whole Hierarchies: Promises, Limitations, and Open Challenges</a></div><div class="pauth">Amir Mohammad Karimi Mamaghan, Ferdinand Kapl, Andrea Dittadi et al.</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Sec. 5 Discussion:</strong> Our results are consistent with recent hierarchical OC studies showing that the benefits of hierarchy can be strongly level- and objective-dependent [16].</div></details></td><td class="venue-col">arXiv</td><td class="area-col muted">Slot-attention OCL: application, analysis or new setting</td><td class="cites-col">HSA</td><td class="use-col"><span class="tier-pill tp-cite">Cites only</span><div class="use-desc">Cites</div></td></tr>
+<tr class="citer-row" data-tier="cite" data-inu="1" data-search="linslot: exploiting linear representation hypothesis for unsupervised attribute discovery from slot based object representation sanket gandhi, utkarsh giri, varun subramanium et al. arxiv slot-attention ocl method metaslot cites &amp; yemez (2025b); liu et al. (2025); nguyen et al. (2026)."><td class="num date-col">2026-10</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2610.10722" target="_blank" rel="noopener">LinSlot: Exploiting Linear Representation hypothesis for unsupervised attribute discovery from slot based object representation</a></div><div class="pauth">Sanket Gandhi, Utkarsh Giri, Varun Subramanium et al.</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Related work:</strong> &amp; Yemez (2025b); Liu et al. (2025); Nguyen et al. (2026).</div></details></td><td class="venue-col">arXiv <span class="tag tag-scope" title="Inside the 37-paper core method scope">Core 37</span></td><td class="area-col muted">Slot-attention OCL method</td><td class="cites-col">MetaSlot</td><td class="use-col"><span class="tier-pill tp-cite">Cites only</span><div class="use-desc">Cites</div></td></tr>
+<tr class="citer-row" data-tier="cite" data-inu="0" data-search="weakly supervised concept bottleneck learning for robust two stage object centric visual reasoning sparsh tiwari, gesina schwalbe, bettina finzel arxiv slot-attention ocl: application, analysis or new setting metaslot cites layers introduces significant training instabilities (liu et al., 2025)."><td class="num date-col">2026-08</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2608.22584" target="_blank" rel="noopener">Weakly supervised concept Bottleneck Learning for Robust Two stage Object centric visual reasoning</a></div><div class="pauth">Sparsh Tiwari, Gesina Schwalbe, Bettina Finzel</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Method:</strong> layers introduces significant training instabilities (Liu et al., 2025).</div></details></td><td class="venue-col">arXiv</td><td class="area-col muted">Slot-attention OCL: application, analysis or new setting</td><td class="cites-col">MetaSlot</td><td class="use-col"><span class="tier-pill tp-cite">Cites only</span><div class="use-desc">Cites</div></td></tr>
+<tr class="citer-row" data-tier="cite" data-inu="0" data-search="object-centric lejepa j geusen, e konukoglu arxiv object-centric, not slot attention metaslot cites "><td class="num date-col">2026-07</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2607.02404" target="_blank" rel="noopener">Object-centric LeJEPA</a></div><div class="pauth">J Geusen, E Konukoglu</div></td><td class="venue-col">arXiv</td><td class="area-col muted">Object-centric, not slot attention</td><td class="cites-col">MetaSlot</td><td class="use-col"><span class="tier-pill tp-cite">Cites only</span><div class="use-desc">Cites</div></td></tr>
+<tr class="citer-row" data-tier="cite" data-inu="1" data-search="reconstruction-guided slot curriculum: addressing object over-fragmentation in video object-centric learning wonjun moon, hyun seok seong, jae‐pil heo cvpr 2026 slot-attention ocl method dias cites mimicking human scene understanding [8–16]"><td class="num date-col">2026-06</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2603.22758" target="_blank" rel="noopener">Reconstruction-Guided Slot Curriculum: Addressing Object Over-Fragmentation in Video Object-Centric Learning</a></div><div class="pauth">WonJun Moon, Hyun Seok Seong, Jae‐Pil Heo</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Sec 2.1 Related Work:</strong> mimicking human scene understanding [8–16]</div></details></td><td class="venue-col">CVPR 2026 <span class="tag tag-scope" title="Inside the 37-paper core method scope">Core 37</span></td><td class="area-col muted">Slot-attention OCL method</td><td class="cites-col">DIAS</td><td class="use-col"><span class="tier-pill tp-cite">Cites only</span><div class="use-desc">Cites</div></td></tr>
+<tr class="citer-row" data-tier="cite" data-inu="0" data-search="prism: progressive reasoning through iterative slot memory for vision ziyu wang, shuangpeng han, mengmi zhang arxiv uses slot attention, not object-centric vq-vfm-ocl cites recent works integrate slot-based representations with discrete learning, including vq-vfm-ocl [45], semantic vq [39], and slot-mllm [6]."><td class="num date-col">2026-05</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2605.30942" target="_blank" rel="noopener">PRISM: Progressive Reasoning through Iterative Slot Memory for Vision</a></div><div class="pauth">Ziyu Wang, Shuangpeng Han, Mengmi Zhang</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Sec 2 Related Work:</strong> Recent works integrate slot-based representations with discrete learning, including VQ-VFM-OCL [45], Semantic VQ [39], and Slot-MLLM [6].</div></details></td><td class="venue-col">arXiv</td><td class="area-col muted">Uses slot attention, not object-centric</td><td class="cites-col">VQ-VFM-OCL</td><td class="use-col"><span class="tier-pill tp-cite">Cites only</span><div class="use-desc">Cites</div></td></tr>
+<tr class="citer-row" data-tier="cite" data-inu="0" data-search="what-where transformer: a slot-centric visual backbone for concurrent representation and localization r yoshihashi, m kada, s ikehata et al. arxiv object-centric, not slot attention smoothsa cites (in its openreview version) "><td class="num date-col">2026-05</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2605.12021" target="_blank" rel="noopener">What-Where Transformer: A Slot-Centric Visual Backbone for Concurrent Representation and Localization</a></div><div class="pauth">R Yoshihashi, M Kada, S Ikehata et al.</div></td><td class="venue-col">arXiv</td><td class="area-col muted">Object-centric, not slot attention</td><td class="cites-col">SmoothSA</td><td class="use-col"><span class="tier-pill tp-cite">Cites only</span><div class="use-desc">Cites (in its OpenReview version)</div></td></tr>
+<tr class="citer-row" data-tier="cite" data-inu="0" data-search="escaping low-rank traps: interpretable visual concept learning via implicit vector quantization shujian gao, yuan wang, chenglong ma et al. iclr 2026 other field vq-vfm-ocl cites vector-quantized vision foundation models for object-centric learning"><td class="num date-col">2026-04</td><td class="paper-col"><div class="ptitle"><a href="https://openalex.org/W7236513115" target="_blank" rel="noopener">Escaping Low-Rank Traps: Interpretable Visual Concept Learning via Implicit Vector Quantization</a></div><div class="pauth">Shujian Gao, Yuan Wang, Chenglong Ma et al.</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>OpenAlex reference list (full text blocked by OpenReview challenge):</strong> Vector-Quantized Vision Foundation Models for Object-Centric Learning</div></details></td><td class="venue-col">ICLR 2026</td><td class="area-col muted">Other field</td><td class="cites-col">VQ-VFM-OCL</td><td class="use-col"><span class="tier-pill tp-cite">Cites only</span> <span class="tag tag-slate">Full text restricted</span><div class="use-desc">Cites</div></td></tr>
+<tr class="citer-row" data-tier="cite" data-inu="0" data-search="rangesam: on the potential of visual foundation models for range-view represented lidar segmentation paul julius kühn, duc anh nguyen, arjan kuijper et al. wacv 2026 workshops other field msf cites recent advances in attention mechanisms [66], multi-scale fusion [93], and contextaware architectures [40] warrant reassessing the rangeview paradigm."><td class="num date-col">2026-03</td><td class="paper-col"><div class="ptitle"><a href="https://doi.org/10.1109/wacvw68408.2026.00166" target="_blank" rel="noopener">RangeSAM: On the Potential of Visual Foundation Models for Range-View Represented LiDAR Segmentation</a></div><div class="pauth">Paul Julius Kühn, Duc Anh Nguyen, Arjan Kuijper et al.</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Sec 1 Introduction:</strong> recent advances in attention mechanisms [66], multi-scale fusion [93], and contextaware architectures [40] warrant reassessing the rangeview paradigm.</div></details></td><td class="venue-col">WACV 2026 Workshops</td><td class="area-col muted">Other field</td><td class="cites-col">MSF</td><td class="use-col"><span class="tier-pill tp-cite">Cites only</span><div class="use-desc">Cites</div></td></tr>
+<tr class="citer-row" data-tier="cite" data-inu="0" data-search="hclsm: hierarchical causal latent state machines for object-centric world modeling jaber jaber, osama jaber arxiv slot-attention ocl: application, analysis or new setting metaslot cites adaptive slot methods (fan, 2024) or codebook-based deduplication (metaslot, 2025) are promising directions."><td class="num date-col">2026-03</td><td class="paper-col"><div class="ptitle"><a href="https://arxiv.org/abs/2603.29090" target="_blank" rel="noopener">HCLSM: Hierarchical Causal Latent State Machines for Object-Centric World Modeling</a></div><div class="pauth">Jaber Jaber, Osama Jaber</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>Limitations: Slot Count:</strong> Adaptive slot methods (Fan, 2024) or codebook-based deduplication (MetaSlot, 2025) are promising directions.</div></details></td><td class="venue-col">arXiv</td><td class="area-col muted">Slot-attention OCL: application, analysis or new setting</td><td class="cites-col">MetaSlot</td><td class="use-col"><span class="tier-pill tp-cite">Cites only</span><div class="use-desc">Cites</div></td></tr>
+<tr class="citer-row" data-tier="cite" data-inu="0" data-search="msdnet:a multi-scale and multi-domain remote sensing satellite image object detection method y. q. li, zhiwen wang, jingxian liu et al. ssrn preprint other field msf cites multi-scale fusion for object representation"><td class="num date-col">2026-01</td><td class="paper-col"><div class="ptitle"><a href="https://doi.org/10.2139/ssrn.6543204" target="_blank" rel="noopener">MSDNet:A Multi-scale and Multi-domain Remote Sensing Satellite Image Object Detection method</a></div><div class="pauth">Y. Q. Li, Zhiwen Wang, Jingxian Liu et al.</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>OpenAlex reference list (full text not accessible, SSRN 403):</strong> Multi-Scale Fusion for Object Representation</div></details></td><td class="venue-col">SSRN preprint</td><td class="area-col muted">Other field</td><td class="cites-col">MSF</td><td class="use-col"><span class="tier-pill tp-cite">Cites only</span> <span class="tag tag-slate">Full text restricted</span><div class="use-desc">Cites</div></td></tr>
+<tr class="citer-row" data-tier="cite" data-inu="0" data-search="domain-adaptive self-supervised contrastive hashing for scalable chest radiograph retrieval shulong pan ieee access other field msf cites multi-scale fusion for object representation"><td class="num date-col">2026</td><td class="paper-col"><div class="ptitle"><a href="https://doi.org/10.1109/ACCESS.2026.3713435" target="_blank" rel="noopener">Domain-Adaptive Self-Supervised Contrastive Hashing for Scalable Chest Radiograph Retrieval</a></div><div class="pauth">Shulong Pan</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>OpenAlex reference list (IEEE Xplore full text blocked):</strong> Multi-Scale Fusion for Object Representation</div></details></td><td class="venue-col">IEEE Access</td><td class="area-col muted">Other field</td><td class="cites-col">MSF</td><td class="use-col"><span class="tier-pill tp-cite">Cites only</span> <span class="tag tag-slate">Full text restricted</span><div class="use-desc">Cites</div></td></tr>
+<tr class="citer-row" data-tier="cite" data-inu="0" data-search="boxaware: spatial-prior-guided token pruning for video-based 3d mllms j gu, s li, x zhou workshop on low-level vision frontiers other field oc-vtp cites (full text verified directly from PDF; author check) "><td class="num date-col">2026</td><td class="paper-col"><div class="ptitle"><a href="https://openreview.net/forum?id=ttZRcJGIBT" target="_blank" rel="noopener">BoxAware: Spatial-Prior-Guided Token Pruning for Video-Based 3D MLLMs</a></div><div class="pauth">J Gu, S Li, X Zhou</div></td><td class="venue-col">Workshop on Low-Level Vision Frontiers</td><td class="area-col muted">Other field</td><td class="cites-col">OC-VTP</td><td class="use-col"><span class="tier-pill tp-cite">Cites only</span> <span class="tag tag-slate">PDF verified (author)</span><div class="use-desc">Cites (full text verified directly from PDF; author check)</div></td></tr>
+<tr class="citer-row" data-tier="cite" data-inu="0" data-search="medprunevlm: anatomy-aware hallucination reduction for medical large vision language models a tursunov, s babar, h oh et al. accv 2026 other field oc-vtp cites "><td class="num date-col">2026</td><td class="paper-col"><div class="ptitle"><a href="https://openaccess.thecvf.com/content/ACCV2026/html/Tursunov_MedPruneVLM_Anatomy-Aware_Hallucination_Reduction_for_Medical_Large_Vision_Language_Models_ACCV_2026_paper.html" target="_blank" rel="noopener">MedPruneVLM: Anatomy-Aware Hallucination Reduction for Medical Large Vision Language Models</a></div><div class="pauth">A Tursunov, S Babar, H Oh et al.</div></td><td class="venue-col">ACCV 2026</td><td class="area-col muted">Other field</td><td class="cites-col">OC-VTP</td><td class="use-col"><span class="tier-pill tp-cite">Cites only</span><div class="use-desc">Cites</div></td></tr>
+<tr class="citer-row" data-tier="cite" data-inu="0" data-search="logging geological semantics using kohonen self-organizing map clustering zhengfa yang, jun zhou, juan zhang et al. iciotsc 2025 other field msf cites multi-scale fusion for object representation"><td class="num date-col">2025-11</td><td class="paper-col"><div class="ptitle"><a href="https://doi.org/10.1109/CIoTSC67482.2025.11413153" target="_blank" rel="noopener">Logging Geological Semantics Using Kohonen Self-Organizing Map Clustering</a></div><div class="pauth">Zhengfa Yang, Jun Zhou, Juan Zhang et al.</div><details class="qbox"><summary>Evidence excerpt</summary><div class="qbody"><strong>OpenAlex reference list (IEEE full text not accessible):</strong> Multi-Scale Fusion for Object Representation</div></details></td><td class="venue-col">ICIOTSC 2025</td><td class="area-col muted">Other field</td><td class="cites-col">MSF</td><td class="use-col"><span class="tier-pill tp-cite">Cites only</span> <span class="tag tag-slate">Full text restricted</span><div class="use-desc">Cites</div></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <details class="archive">
+        <summary>Earlier work before object-centric learning (2018–2023): 41 external citing papers (separate from OCL counts)</summary>
+        <div class="tscroll">
+          <table>
+            <thead><tr><th>Paper</th><th>Authors &amp; venue</th><th>Cites my earlier paper</th></tr></thead>
+            <tbody><tr><td><a href="https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adfm.77444" target="_blank" rel="noopener">Polymer Substrates for Flexible Sensors: Advances and Contributions to Smart Agriculture</a></td><td class="muted">Y Li, Z Xiao, Z Yan, AR Altaf, Q Song et al. · Advanced Functional…, 2026</td><td>Emerging plant wearable sensors</td></tr>
+<tr><td><a href="https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adma.74652" target="_blank" rel="noopener">Engineering Multiscale Biohybrid Interfaces for Signal Sensing and Functional Regulation of Electronic Plants</a></td><td class="muted">Z Gao, Y Huang, H Zhao, S Wang · Advanced Materials, 2026</td><td>Emerging plant wearable sensors</td></tr>
+<tr><td><a href="https://www.sciencedirect.com/science/article/pii/S2773237126000572" target="_blank" rel="noopener">Advances in electrochemical sensing for plant health monitoring</a></td><td class="muted">J Zhang, H Wan, M Xu, W Gu, C Zhu · Advanced Agrochem, 2026</td><td>Emerging plant wearable sensors</td></tr>
+<tr><td><a href="https://www.mdpi.com/2077-0472/16/18/1937" target="_blank" rel="noopener">Plant Wearable Sensors: A Comparative Review of Invasive and Non-Invasive Approaches for Real-Time Plant Health Monitoring</a></td><td class="muted">J Zheng, Q Pan, Y Zhang, C Guo, H Mao, X Zhang · Agriculture, 2026</td><td>Emerging plant wearable sensors</td></tr>
+<tr><td><a href="https://www.sciencedirect.com/science/article/pii/S0026265X26022460" target="_blank" rel="noopener">Next-generation wearable sensors for plant health monitoring: Enhancing adaptability, autonomy, and intelligence</a></td><td class="muted">D Wang, W Huang, Y Wang, H Jiang, H Zhou et al. · Microchemical…, 2026</td><td>Emerging plant wearable sensors</td></tr>
+<tr><td><a href="https://link.springer.com/article/10.1186/s40486-026-00275-3" target="_blank" rel="noopener">Next-generation plant-wearable sensors: materials, sensing mechanisms, and plant health monitoring</a></td><td class="muted">KR Kaja, S Hajra, RK Rajaboina et al. · Micro and Nano…, 2026</td><td>Emerging plant wearable sensors</td></tr>
+<tr><td><a href="https://www.emerald.com/sr/article/doi/10.1108/SR-03-2026-0341/1388643" target="_blank" rel="noopener">Research and applications of plant flexible wearable sensor technology: a review</a></td><td class="muted">F Zhang, G Yan, B Yan, Z Yang, Y Zhang, Y Wang et al. · Sensor…, 2026</td><td>Emerging plant wearable sensors</td></tr>
+<tr><td><a href="https://www.sciencedirect.com/science/article/pii/S2950235726000144" target="_blank" rel="noopener">Hydrogel-enabled wearable bioelectronics from health monitoring to wound therapy</a></td><td class="muted">J Zhang, J Jiao · Wearable Electronics, 2026</td><td>Emerging plant wearable sensors</td></tr>
+<tr><td><a href="https://www.mdpi.com/2313-7673/11/10/763" target="_blank" rel="noopener">Inkjet and Related Printing Technologies for Plant Systems: From Physiological Monitoring to Functional Biofabrication</a></td><td class="muted">X Wang, X Zhang, G Wang, B Feng, Y Zhang · Biomimetics, 2026</td><td>Emerging plant wearable sensors</td></tr>
+<tr><td><a href="https://www.sciencedirect.com/science/article/pii/S2666521225001437" target="_blank" rel="noopener">The potential of artificial intelligence in advancing neuroscience: A systematic review of current applications and models</a></td><td class="muted">F Afroughi, SA SeyedAlinaghi, P Mirzapour et al. · Intelligence-Based…, 2026</td><td>BIDL</td></tr>
+<tr><td><a href="https://api.taylorfrancis.com/content/chapters/edit/download?identifierName=doi&amp;identifierValue=10.1201/9781032661025-1&amp;type=chapterpdf" target="_blank" rel="noopener">Introduction to machine learning and its applications to neuroscience</a></td><td class="muted">W Shafik · Machine Learning for Neurodegenerative…, 2025</td><td>BIDL</td></tr>
+<tr><td><a href="https://link.springer.com/article/10.1007/s11760-024-02999-4" target="_blank" rel="noopener">Multi-task aided face recognition network with convolution kernel spatial collaboration</a></td><td class="muted">C Yan, Z Zheng · Signal, Image and Video Processing, 2024</td><td>Convolution of convolution</td></tr>
+<tr><td><a href="https://ieeexplore.ieee.org/abstract/document/10900609/" target="_blank" rel="noopener">Coupled homogeneous Hopfield neural networks: Simplest model design, synchronization, and multiplierless circuit implementation</a></td><td class="muted">F Min, C Chen, NGR Broderick · IEEE Transactions on Neural…, 2025</td><td>Modeling learnable electrical synapse for high precision spa</td></tr>
+<tr><td><a href="https://proceedings.mlr.press/v202/deng23d.html" target="_blank" rel="noopener">Surrogate module learning: Reduce the gradient error accumulation in training spiking neural networks</a></td><td class="muted">S Deng, H Lin, Y Li, S Gu · International Conference on…, 2023</td><td>Modeling learnable electrical synapse for high precision spa</td></tr>
+<tr><td><a href="https://www.sciencedirect.com/science/article/pii/S0378437124001821" target="_blank" rel="noopener">Collective behaviors of fractional-order FithzHugh–Nagumo network</a></td><td class="muted">Z Yao, K Sun, H Wang · Physica A: Statistical Mechanics and its…, 2024</td><td>Modeling learnable electrical synapse for high precision spa</td></tr>
+<tr><td><a href="https://www.mdpi.com/1424-8220/25/19/6048" target="_blank" rel="noopener">Dynamic vision sensor-driven spiking neural networks for low-power event-based tracking and recognition</a></td><td class="muted">B Feng, R Zhu, Y Zhu, Y Jin, J Ju · Sensors, 2025</td><td>Modeling learnable electrical synapse for high precision spa</td></tr>
+<tr><td><a href="https://www.sciencedirect.com/science/article/pii/S0893608025008317" target="_blank" rel="noopener">Enhancing robustness of spiking neural networks through retina-like coding and memory-based neurons</a></td><td class="muted">J Zhang, K Wang, M Yao, H Xu, P Zhou, B Xu, G Li · Neural Networks, 2026</td><td>Modeling learnable electrical synapse for high precision spa</td></tr>
+<tr><td><a href="https://ieeexplore.ieee.org/abstract/document/9950361/" target="_blank" rel="noopener">Rethinking pretraining as a bridge from anns to snns</a></td><td class="muted">Y Lin, Y Hu, S Ma, D Yu, G Li · IEEE Transactions on Neural…, 2022</td><td>Modeling learnable electrical synapse for high precision spa</td></tr>
+<tr><td><a href="https://www.sciencedirect.com/science/article/pii/S0893608026002923" target="_blank" rel="noopener">Recurrent spiking neural networks with bimodal neuronal time scales for learning performance enhancement</a></td><td class="muted">X Wei, X Zhou, X Liu, Y Zang, Q Yu · Neural Networks, 2026</td><td>Modeling learnable electrical synapse for high precision spa</td></tr>
+<tr><td><a href="https://www.worldscientific.com/doi/abs/10.1142/S0129065724500710" target="_blank" rel="noopener">Sparse spike feature learning to recognize traceable interictal epileptiform spikes</a></td><td class="muted">C Cheng, Y Shi, Y Liu, B You, Y Zhou et al. · International journal of…, 2025</td><td>Modeling learnable electrical synapse for high precision spa</td></tr>
+<tr><td><a href="https://www.mdpi.com/1424-8220/26/5/1437" target="_blank" rel="noopener">MSF: Multi-Level Spatiotemporal Filtering for Event Denoising via Motion Estimation</a></td><td class="muted">J Wang, K Yu, X Xu, N Shan · Sensors, 2026</td><td>Modeling learnable electrical synapse for high precision spa</td></tr>
+<tr><td><a href="https://www.sciencedirect.com/science/article/pii/S0893608022002787" target="_blank" rel="noopener">LS-NTP: Unifying long-and short-range spatial correlations for near-surface temperature prediction</a></td><td class="muted">G Xu, X Li, S Feng, Y Ye, Z Tu, K Lin, Z Huang · Neural Networks, 2022</td><td>Modeling learnable electrical synapse for high precision spa</td></tr>
+<tr><td><a href="https://link.springer.com/chapter/10.1007/978-981-99-8132-8_14" target="_blank" rel="noopener">Lateral interactions spiking actor network for reinforcement learning</a></td><td class="muted">X Chen, R Xiao, Q Yang, J Lv · International Conference on Neural…, 2023</td><td>Modeling learnable electrical synapse for high precision spa</td></tr>
+<tr><td><a href="https://www.sciencedirect.com/science/article/pii/S0893608024008943" target="_blank" rel="noopener">Heterogeneous graph embedding with dual edge differentiation</a></td><td class="muted">Y Chen, F Chen, Z Wu, Z Chen, Z Cai, Y Tan, S Wang · Neural Networks, 2025</td><td>Learnable Heterogeneous Convolution</td></tr>
+<tr><td><a href="https://www.mdpi.com/2073-8994/17/11/1952" target="_blank" rel="noopener">AHLFNet: Adaptive High–Low Frequency Collaborative Auxiliary Feature Alignment Network</a></td><td class="muted">C Yue, J Li · Symmetry, 2025</td><td>Learnable Heterogeneous Convolution</td></tr>
+<tr><td><a href="https://www.sciencedirect.com/science/article/pii/S0893608022002453" target="_blank" rel="noopener">SIRe-Networks: Convolutional neural networks architectural extension for information preservation via skip/residual connections and interlaced auto-encoders</a></td><td class="muted">D Avola, L Cinque, A Fagioli, GL Foresti · Neural Networks, 2022</td><td>Learnable Heterogeneous Convolution</td></tr>
+<tr><td><a href="https://link.springer.com/article/10.1007/s11276-020-02445-6" target="_blank" rel="noopener">Unification of Blockchain and Internet of Things (BIoT): requirements, working model, challenges and future directions</a></td><td class="muted">B Bhushan, C Sahoo, P Sinha, A Khamparia · Wireless Networks, 2021</td><td>A oneM2M-compliant stacked middleware promoting IoT research</td></tr>
+<tr><td><a href="https://pdfs.semanticscholar.org/921b/5f5bd30a3d842448c43028e2c1e4c089d2a4.pdf" target="_blank" rel="noopener">The internet of medical things in healthcare management: a review</a></td><td class="muted">C Ejiyi, Z Qin, MB Ejiyi, GU Nneji, HN Monday et al. · J Digit…, 2023</td><td>A oneM2M-compliant stacked middleware promoting IoT research</td></tr>
+<tr><td><a href="https://ieeexplore.ieee.org/abstract/document/9328448/" target="_blank" rel="noopener">IoT service slicing and task offloading for edge computing</a></td><td class="muted">J Hwang, L Nkenyereye, N Sung et al. · IEEE Internet of Things…, 2021</td><td>A oneM2M-compliant stacked middleware promoting IoT research</td></tr>
+<tr><td><a href="https://www.sciencedirect.com/science/article/pii/S2590123025005845" target="_blank" rel="noopener">The role of Industry 4.0 technologies in the export flower industry: insights from a systematic literature review and surveys in emerging economies</a></td><td class="muted">F Mantilla, G Mejía, D Tascón · Results in Engineering, 2025</td><td>A oneM2M-compliant stacked middleware promoting IoT research</td></tr>
+<tr><td><a href="https://onlinelibrary.wiley.com/doi/abs/10.1002/cpe.7741" target="_blank" rel="noopener">Edge computing: A systematic mapping study</a></td><td class="muted">J Sakhdari, B Zolfaghari, S Izadpanah et al. · Concurrency and…, 2023</td><td>A oneM2M-compliant stacked middleware promoting IoT research</td></tr>
+<tr><td><a href="https://www.mdpi.com/1424-8220/19/20/4567" target="_blank" rel="noopener">Implementation of sensing and actuation capabilities for IoT devices using oneM2M platforms</a></td><td class="muted">J Yun, IY Ahn, JS Song, J Kim · Sensors, 2019</td><td>A oneM2M-compliant stacked middleware promoting IoT research</td></tr>
+<tr><td><a href="https://link.springer.com/article/10.1186/s13174-021-00144-9" target="_blank" rel="noopener">Interoperability between OPC UA and oneM2M</a></td><td class="muted">S Cavalieri, S Mulè · Journal of Internet Services and Applications, 2021</td><td>A oneM2M-compliant stacked middleware promoting IoT research</td></tr>
+<tr><td><a href="https://ieeexplore.ieee.org/abstract/document/8764445/" target="_blank" rel="noopener">Design of oneM2M-based fog computing architecture</a></td><td class="muted">SSD Xu, CH Chen, TC Chang · IEEE Internet of Things Journal, 2019</td><td>A oneM2M-compliant stacked middleware promoting IoT research</td></tr>
+<tr><td><a href="https://www.mdpi.com/2076-3417/12/4/2260" target="_blank" rel="noopener">OneM2M-enabled prediction of high particulate matter data based on Multi-Dense Layer BiLSTM model</a></td><td class="muted">AT Prihatno, IBKY Utama, YM Jang · Applied Sciences, 2022</td><td>A oneM2M-compliant stacked middleware promoting IoT research</td></tr>
+<tr><td><a href="https://peerj.com/articles/cs-545.pdf" target="_blank" rel="noopener">ScaleUp: middleware for intelligent environments</a></td><td class="muted">D Alghazzawi, G Aldabbagh et al. · PeerJ Computer…, 2021</td><td>A oneM2M-compliant stacked middleware promoting IoT research</td></tr>
+<tr><td><a href="https://search.proquest.com/openview/c84c117644cf2d2ccbc8b9d54b6fbf2d/1?pq-origsite=gscholar&amp;cbl=2026366&amp;diss=y" target="_blank" rel="noopener">Industry 4.0 and Production Optimization in Ecuador&#x27;s Rose Export Sector: An integrated Approach</a></td><td class="muted">FEM Patiño · 2026</td><td>A oneM2M-compliant stacked middleware promoting IoT research</td></tr>
+<tr><td><a href="https://ieeexplore.ieee.org/abstract/document/9689372/" target="_blank" rel="noopener">Cosmic-common smart iot connectiv onem2m common service platform for intelligent transportation system</a></td><td class="muted">G Satheesh, P Rosayyan et al. · 2021 2nd International…, 2021</td><td>A oneM2M-compliant stacked middleware promoting IoT research</td></tr>
+<tr><td><a href="https://www.researchgate.net/profile/Deeksha-Devendra/publication/365172525_Compact_electric_vehicle_charging_infrastructure_for_two-wheelers_From_grid_system_to_grid_free_Tragetting_a_design_with_Open_Charge_Point_Protocol_to_develop_an_internet_of_chargers/links/6367b19d2f4bca7fd039ac8e/Compact-electric-vehicle-charging-infrastructure-for-two-wheelers-From-grid-system-to-grid-free-Tragetting-a-design-with-Open-Charge-Point-Protocol-to-develop-an-internet-of-chargers.pdf" target="_blank" rel="noopener">Compact electric vehicle charging infrastructure for two-wheelers: From grid system to grid free</a></td><td class="muted">D Devendra · 2022</td><td>A oneM2M-compliant stacked middleware promoting IoT research</td></tr>
+<tr><td><a href="https://link.springer.com/chapter/10.1007/978-981-15-9927-9_71" target="_blank" rel="noopener">Application and Challenges of Blockchain with IoT</a></td><td class="muted">K Bhasin, P Gulati, A Sharma, A Shankar · Emerging Technologies in Data…, 2021</td><td>A oneM2M-compliant stacked middleware promoting IoT research</td></tr>
+<tr><td><a href="https://repositorio.ufersa.edu.br/handle/prefix/7367" target="_blank" rel="noopener">MORE4IOT-um middleware multiprotocolo para internet das coisas</a></td><td class="muted">RFM Alves · 2021</td><td>A oneM2M-compliant stacked middleware promoting IoT research</td></tr></tbody>
+          </table>
+        </div>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Sources &amp; compilation date:</strong> Compiled 20 Dec 2026 from public GitHub repositories and release archives (<a href="https://github.com/Genera1Z" target="_blank" rel="noopener">github.com/Genera1Z</a>), arXiv, OpenAlex, and conference proceedings. Artifact release contents of other groups were read from their public READMEs and repositories. All comparisons are descriptive.</p>
+    <p><strong>Disclosure notes:</strong> One application/analysis entry in the 46-paper appendix (<em>HHS</em>, CVPR 2026 Workshop, outside the 37-paper core scope) is co-authored by a collaborator. Entries where source-checkpoint origin is inferred (<em>SSR</em>), where full text was verified directly by the author (<em>DynaProto</em>, <em>CoSlot</em>, <em>BoxAware</em>), or where publisher paywalls/challenges restricted automated access are explicitly tagged in Section 06.</p>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const flt = document.getElementById('flt');
+  const qin = document.getElementById('qsearch');
+  const rows = Array.from(document.querySelectorAll('#ct tr.citer-row'));
+  const cline = document.getElementById('count-line');
+  const tbtn = document.getElementById('toggle-quotes');
+  let active = 'beyond';
+  let allOpen = false;
+
+  const LABEL_MAP = {
+    '': 'All papers',
+    'beyond': 'Go beyond citing',
+    'built': 'Directly built on my work',
+    'code': 'Runs code / ckpt',
+    'module': 'Reuses recipe / module',
+    'proto': 'Follows protocol',
+    'base': 'Benchmarks only',
+    'cite': 'Cites only',
+    'core': 'In 37-paper scope'
+  };
+
+  function matchesFilter(row, f) {
+    if (!f) return true;
+    const t = row.dataset.tier;
+    if (f === 'beyond') return t !== 'cite';
+    if (f === 'built') return t === 'code' || t === 'module' || t === 'proto';
+    if (f === 'core') return row.dataset.inu === '1';
+    return t === f;
+  }
+
+  function apply() {
+    const q = (qin.value || '').trim().toLowerCase();
+    let shown = 0;
+    for (const r of rows) {
+      const ok = matchesFilter(r, active) && (!q || r.dataset.search.includes(q));
+      r.style.display = ok ? '' : 'none';
+      if (ok) shown++;
+    }
+    cline.textContent = `Showing ${shown} of ${rows.length} papers (filter: ${LABEL_MAP[active]}${q ? ', search: "' + qin.value.trim() + '"' : ''}).`;
+  }
+
+  flt.addEventListener('click', (e) => {
+    const b = e.target.closest('button[data-f]');
+    if (!b) return;
+    active = b.dataset.f;
+    for (const btn of flt.querySelectorAll('button')) {
+      btn.setAttribute('aria-pressed', btn === b ? 'true' : 'false');
+    }
+    apply();
+  });
+
+  qin.addEventListener('input', apply);
+
+  tbtn.addEventListener('click', () => {
+    allOpen = !allOpen;
+    for (const d of document.querySelectorAll('#ct details.qbox')) {
+      d.open = allOpen;
+    }
+    tbtn.textContent = allOpen ? 'Collapse all excerpts' : 'Expand all excerpts';
+  });
+
+  // Initial filter: beyond citing (matches default aria-pressed="true")
+  apply();
+
+  // Lightweight scroll-spy for sticky nav
+  const navLinks = Array.from(document.querySelectorAll('.subnav a[href^="#"]'));
+  const targets = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      const vis = entries.filter(en => en.isIntersecting).sort((a,b) => b.intersectionRatio - a.intersectionRatio);
+      if (!vis.length) return;
+      const id = '#' + vis[0].target.id;
+      for (const a of navLinks) a.classList.toggle('active', a.getAttribute('href') === id);
+    }, { rootMargin: '-20% 0px -65% 0px', threshold: [0.05, 0.25] });
+    targets.forEach(t => io.observe(t));
+  }
+})();
+</script>
+</body>
+</html>
